@@ -1,0 +1,11 @@
+{
+  "state": "COMPLETED",
+  "gpu": 1,
+  "pid": 998630,
+  "index": 7,
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "current_run_id": null,
+  "updated_at": "2026-11-19T10:36:37.304937+00:00"
+}

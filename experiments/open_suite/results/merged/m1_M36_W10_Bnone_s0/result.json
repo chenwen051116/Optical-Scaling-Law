@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "m1_M36_W10_Bnone_s0",
+    "out_dir": "./open_suite/results/m1_M36_W10_Bnone_s0",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 8,
+    "M_layer": 36,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": null,
+    "dlo_lam": null,
+    "dll_lam": null,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 10368,
+    "D_full": 12500,
+    "D_eff": 12500.0,
+    "N_over_D_full": 0.82944,
+    "N_over_D_eff": 0.82944,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 27.0,
+    "dll_lam": 13.5,
+    "dlo_lam": 27.0,
+    "sim_size": 72
+  },
+  "metrics": {
+    "eps_c128_mean": 0.009905170776558562,
+    "eps_c128_median": 0.009732692707857466,
+    "eps_c128_p90": 0.010816173238314365,
+    "eps_c128_max": 0.010921952917212178,
+    "rel_eps_c128_mean": 0.03000360855739581,
+    "eta_mean": 2.4213690851237488e-08,
+    "eps_dist_c128_mean": 0.009905170776558562,
+    "eps_dist_c128_median": 0.009732692707857466,
+    "rel_eps_dist_c128_mean": 0.03000360855739581
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.010655762164841733,
+      0.009491816716095279,
+      0.010804419940659053,
+      0.009982918763552215,
+      0.009865945235291435,
+      0.009478588885826086,
+      0.0086159416046475,
+      0.009501668829602681,
+      0.009732692707857466,
+      0.010921952917212178
+    ],
+    "rel_eps_c128": [
+      0.03197418218785275,
+      0.031538192009078404,
+      0.030611311987684374,
+      0.030500901433126917,
+      0.029064146485145582,
+      0.02892713757391781,
+      0.02697927167819268,
+      0.027407178098612137,
+      0.029922549414151338,
+      0.03311121470619612
+    ],
+    "eta": [
+      9.922486290290596e-08,
+      5.3252210683352565e-08,
+      2.8300316553178845e-08,
+      1.9421614969932206e-08,
+      1.2256825785677896e-08,
+      8.765130677815717e-09,
+      6.275601959854316e-09,
+      5.04482454418921e-09,
+      4.457310135029487e-09,
+      5.138210300438672e-09
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.009409225545823574
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.004095620010048151
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.0028911475092172623
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.0018565248465165496
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 0.0011915756622329354
+    }
+  ],
+  "timing": {
+    "train_sec": 143.57881879806519,
+    "eval_sec": 0.008364677429199219,
+    "total_sec": 144.46633672714233
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5090",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

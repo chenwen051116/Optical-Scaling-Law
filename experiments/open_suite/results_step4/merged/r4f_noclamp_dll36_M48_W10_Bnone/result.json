@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "r4f_noclamp_dll36_M48_W10_Bnone",
+    "out_dir": "./open_suite/results_step4/r4f_noclamp_dll36_M48_W10_Bnone",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 8,
+    "M_layer": 48,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": 36.0,
+    "dlo_lam": 36.0,
+    "dll_lam": 36.0,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "loss_eps": 1e-30,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 18432,
+    "D_full": 12500,
+    "D_eff": 12500.0,
+    "N_over_D_full": 1.47456,
+    "N_over_D_eff": 1.47456,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 36.0,
+    "dll_lam": 36.0,
+    "dlo_lam": 36.0,
+    "sim_size": 96
+  },
+  "metrics": {
+    "eps_c128_mean": 0.0003706064635510686,
+    "eps_c128_median": 0.00034252518514103417,
+    "eps_c128_p90": 0.00045560478351758433,
+    "eps_c128_max": 0.0005422590244658395,
+    "rel_eps_c128_mean": 0.0011244411997305213,
+    "eta_mean": 7.229193047585136e-12,
+    "eps_dist_c128_mean": 0.0003706064635510686,
+    "eps_dist_c128_median": 0.00034252518514103417,
+    "rel_eps_dist_c128_mean": 0.0011244411997305213
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.0004459765345233338,
+      0.00034292516528241964,
+      0.0002703114633583014,
+      0.0003697649078297135,
+      0.00040760582098477,
+      0.0003367928926930776,
+      0.0003287255093596602,
+      0.00034252518514103417,
+      0.0003191781318725367,
+      0.0005422590244658395
+    ],
+    "rel_eps_c128": [
+      0.0013382182096186147,
+      0.00113942778615631,
+      0.0007658521775490836,
+      0.0011297460466492117,
+      0.001200768401482966,
+      0.0010278380524994478,
+      0.0010293448158681419,
+      0.0009879999946086281,
+      0.0009812930202925255,
+      0.001643923492580284
+    ],
+    "eta": [
+      2.6096332633278405e-11,
+      1.3365936094696168e-11,
+      9.0506833214889e-12,
+      5.6620714679531595e-12,
+      4.1378713512063545e-12,
+      3.043584912858604e-12,
+      2.510134254941714e-12,
+      2.3613067131845742e-12,
+      2.4419116911939206e-12,
+      3.622098035049564e-12
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.008821200579404831
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.0022307203616946936
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.0010623462731018662
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.0002610635419841856
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 4.4810301915276796e-05
+    }
+  ],
+  "timing": {
+    "train_sec": 707.1939218044281,
+    "eval_sec": 0.02288532257080078,
+    "total_sec": 716.9337866306305
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2080 Ti",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

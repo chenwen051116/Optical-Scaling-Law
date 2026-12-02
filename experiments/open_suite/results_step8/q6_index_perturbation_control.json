@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "generated_at_utc": "2026-11-22T01:03:44.100413+00:00",
+  "n_trained_runs": 0,
+  "dn_offset": 0.001,
+  "hostname": "anonymous-gpu-host",
+  "device_name": "NVIDIA GeForce RTX 5090",
+  "torch_version": "2.12.0+cu130",
+  "cuda_version": "13.0",
+  "notes": "Zero-training forward evaluation comparing n=1.720 vs n=1.721 on archived float64 height arrays. In every grid row, the frozen nominal gain m0(q) is calibrated at n=1.720 on THAT SAME evaluation grid q.",
+  "masks": [
+    {
+      "tag": "m1_M48_W10_Bnone_s0",
+      "archived_npz": "open_suite/results_step5/archived_masks/m1_M48_W10_Bnone_s0.npz",
+      "h_eff_sha256": "87227b1ee284e4162f7a2319a1c60ce8bba411e3437698ae72b154cd4e8cb3f8",
+      "K": 8,
+      "M_layer": 48,
+      "W": 10,
+      "B": null,
+      "q_train": 1,
+      "seed": 0,
+      "grid_evaluations": [
+        {
+          "q_eval": 1,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 3.51673875300801e-13,
+          "perturbed_refit_mse": 3.544482030088229e-05,
+          "perturbed_frozen_mse": 0.0006613004997798812,
+          "frozen_over_refit_perturbed": 18.657183028895766,
+          "nominal_eta_fov_mean": 5.484713652702273e-07,
+          "perturbed_eta_fov_mean": 5.443040066640811e-07,
+          "nominal_eta_coh_mean": 1.3844128897038154e-07,
+          "perturbed_eta_coh_mean": 1.3719002042227048e-07,
+          "q1_W10_beff_nominal_fit_curve_perturbed_refit": 8.441983997603495,
+          "q1_W10_beff_nominal_fit_curve_perturbed_frozen": 6.133677475311258
+        },
+        {
+          "q_eval": 6,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 0.18751544994618574,
+          "perturbed_refit_mse": 0.18692583384126552,
+          "perturbed_frozen_mse": 0.18720296065481273,
+          "frozen_over_refit_perturbed": 1.0014825495644575,
+          "nominal_eta_fov_mean": 3.262953104561675e-08,
+          "perturbed_eta_fov_mean": 3.182580776576003e-08,
+          "nominal_eta_coh_mean": 1.267894846940796e-08,
+          "perturbed_eta_coh_mean": 1.2331045173331534e-08
+        }
+      ]
+    },
+    {
+      "tag": "s6_M36_W4_Bnone_qtr2_s0",
+      "archived_npz": "open_suite/results_step6/archived_masks_q2/s6_M36_W4_Bnone_qtr2_s0.npz",
+      "h_eff_sha256": "8a03e8381478772f6d92d56232f9a29fce24cfc7e17693b0f8c0dfb9f478092b",
+      "K": 8,
+      "M_layer": 36,
+      "W": 4,
+      "B": null,
+      "q_train": 2,
+      "seed": 0,
+      "grid_evaluations": [
+        {
+          "q_eval": 2,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 8.451333252134299e-14,
+          "perturbed_refit_mse": 9.99139050747424e-06,
+          "perturbed_frozen_mse": 0.0006380934834879881,
+          "frozen_over_refit_perturbed": 63.864332297957,
+          "nominal_eta_fov_mean": 3.2647885459154884e-06,
+          "perturbed_eta_fov_mean": 3.221166908205213e-06,
+          "nominal_eta_coh_mean": 1.5258207651750539e-06,
+          "perturbed_eta_coh_mean": 1.5046697621751056e-06
+        },
+        {
+          "q_eval": 6,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 0.0030791086063534437,
+          "perturbed_refit_mse": 0.0028750186414436096,
+          "perturbed_frozen_mse": 0.00349965337664283,
+          "frozen_over_refit_perturbed": 1.2172628469934295,
+          "nominal_eta_fov_mean": 2.2166728862629355e-06,
+          "perturbed_eta_fov_mean": 2.1833532015933755e-06,
+          "nominal_eta_coh_mean": 1.0248673065455815e-06,
+          "perturbed_eta_coh_mean": 1.008802890094974e-06
+        }
+      ]
+    },
+    {
+      "tag": "s6_M36_W4_B8_qtr2_s0",
+      "archived_npz": "open_suite/results_step6/archived_masks_q2/s6_M36_W4_B8_qtr2_s0.npz",
+      "h_eff_sha256": "8b40b34fae2bcf91e8f3dc8a84e769823eefa66cef15d3d7a4f33d174dabcaf7",
+      "K": 8,
+      "M_layer": 36,
+      "W": 4,
+      "B": 8,
+      "q_train": 2,
+      "seed": 0,
+      "grid_evaluations": [
+        {
+          "q_eval": 2,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 1.3589283473941032e-05,
+          "perturbed_refit_mse": 2.2248165750585923e-05,
+          "perturbed_frozen_mse": 0.00064221547850593,
+          "frozen_over_refit_perturbed": 28.865996671614006,
+          "nominal_eta_fov_mean": 3.3222597837855107e-06,
+          "perturbed_eta_fov_mean": 3.2800908031683333e-06,
+          "nominal_eta_coh_mean": 1.6560815287287027e-06,
+          "perturbed_eta_coh_mean": 1.6347576295449572e-06
+        },
+        {
+          "q_eval": 6,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 0.0028129141913356293,
+          "perturbed_refit_mse": 0.0026374552453366307,
+          "perturbed_frozen_mse": 0.0032535010997659674,
+          "frozen_over_refit_perturbed": 1.2335758513887911,
+          "nominal_eta_fov_mean": 2.1993542694221046e-06,
+          "perturbed_eta_fov_mean": 2.1677565194585707e-06,
+          "nominal_eta_coh_mean": 1.0811293372649186e-06,
+          "perturbed_eta_coh_mean": 1.0653142325679705e-06
+        }
+      ]
+    },
+    {
+      "tag": "s6_M36_W4_Bnone_qtr2_s1",
+      "archived_npz": "open_suite/results_step6/archived_masks_q2/s6_M36_W4_Bnone_qtr2_s1.npz",
+      "h_eff_sha256": "29a114d86e745083c5808c08c3392390156aa1054a1e68704a0d8a5dc622ef43",
+      "K": 8,
+      "M_layer": 36,
+      "W": 4,
+      "B": null,
+      "q_train": 2,
+      "seed": 1,
+      "grid_evaluations": [
+        {
+          "q_eval": 2,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 8.868074846445835e-14,
+          "perturbed_refit_mse": 9.958632995155356e-06,
+          "perturbed_frozen_mse": 0.0006627971855215265,
+          "frozen_over_refit_perturbed": 66.55503680514805,
+          "nominal_eta_fov_mean": 3.4846396315794255e-06,
+          "perturbed_eta_fov_mean": 3.43765600022741e-06,
+          "nominal_eta_coh_mean": 1.6022317082164717e-06,
+          "perturbed_eta_coh_mean": 1.5798512391681235e-06
+        },
+        {
+          "q_eval": 6,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 0.0030722660394484334,
+          "perturbed_refit_mse": 0.0028627336009892394,
+          "perturbed_frozen_mse": 0.0035121125522227996,
+          "frozen_over_refit_perturbed": 1.2268387638336875,
+          "nominal_eta_fov_mean": 2.393377011756732e-06,
+          "perturbed_eta_fov_mean": 2.35715397045502e-06,
+          "nominal_eta_coh_mean": 1.0854175335740893e-06,
+          "perturbed_eta_coh_mean": 1.0683277520275788e-06
+        }
+      ]
+    },
+    {
+      "tag": "s6_M36_W4_B8_qtr2_s1",
+      "archived_npz": "open_suite/results_step6/archived_masks_q2/s6_M36_W4_B8_qtr2_s1.npz",
+      "h_eff_sha256": "790bb70d32236399608e23fdc0dfcc55d092c02fe1cd045335ffab299f5dd348",
+      "K": 8,
+      "M_layer": 36,
+      "W": 4,
+      "B": 8,
+      "q_train": 2,
+      "seed": 1,
+      "grid_evaluations": [
+        {
+          "q_eval": 2,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 1.4379223565349856e-05,
+          "perturbed_refit_mse": 2.323931286617755e-05,
+          "perturbed_frozen_mse": 0.0006737189971584914,
+          "frozen_over_refit_perturbed": 28.99048698376193,
+          "nominal_eta_fov_mean": 2.809653046001546e-06,
+          "perturbed_eta_fov_mean": 2.7732201428414065e-06,
+          "nominal_eta_coh_mean": 1.4079970180291493e-06,
+          "perturbed_eta_coh_mean": 1.389620198520797e-06
+        },
+        {
+          "q_eval": 6,
+          "n_nominal": 1.72,
+          "n_perturbed": 1.7209999999999999,
+          "nominal_refit_mse": 0.0029514869053194606,
+          "perturbed_refit_mse": 0.002759504839131669,
+          "perturbed_frozen_mse": 0.0034064956363524935,
+          "frozen_over_refit_perturbed": 1.2344590188957278,
+          "nominal_eta_fov_mean": 1.8634958572906648e-06,
+          "perturbed_eta_fov_mean": 1.8361556583702787e-06,
+          "nominal_eta_coh_mean": 9.203133984370961e-07,
+          "perturbed_eta_coh_mean": 9.066444653038059e-07
+        }
+      ]
+    }
+  ],
+  "total_sec": 1.7360920906066895
+}

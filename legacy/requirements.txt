@@ -1,0 +1,7 @@
+# Analysis / figures only (no GPU): every script under data/ (except compute_eta.py),
+# vis/, exchange/, experimental_agent/tests/ runs on these.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+pytest
+# GPU training additionally needs torch (see environment.yml)

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "canonical_host": "alex",
+  "canonical_moments_relpath": "open_suite/results_step8/archived_image_optics_step8g/step8g_second_moments.npz",
+  "alternate_moments_relpath": "open_suite/results_step8/archived_image_optics_step8h/step8h_second_moments_cagatay.npz",
+  "alternate_moments_reuse_note": "Byte-identical to Step-8H alternate host moments (917c6ddd4778012898f59020c4b9094453b39531525a9eaac7d06514329e05a7); canonical arrays (45648b99bb2bc7f63c293eaabbce1a33d687cd0e107d6fa51c16d39f15c1176a) are also byte-identical across Step-8G and Step-8H.",
+  "alex_sha256": "45648b99bb2bc7f63c293eaabbce1a33d687cd0e107d6fa51c16d39f15c1176a",
+  "cagatay_sha256": "917c6ddd4778012898f59020c4b9094453b39531525a9eaac7d06514329e05a7",
+  "max_abs_diff": 6.661338147750939e-16,
+  "per_array_max_abs_diff": {
+    "sigma_train_mnist_spatial_c128": 6.661338147750939e-16,
+    "sigma_test_mnist_spatial_c128": 4.440892098500626e-16,
+    "sigma_train_fmnist_spatial_c128": 3.3306690738754696e-16,
+    "sigma_test_fmnist_spatial_c128": 2.220446049250313e-16
+  }
+}

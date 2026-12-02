@@ -1,0 +1,294 @@
+{
+  "schema_version": "2.0",
+  "created_at_utc": "2026-11-20T19:43:23.101763+00:00",
+  "evaluator_version": "open_optical_runner.py_c128_step5_v2",
+  "score_definition": {
+    "full_space": "metrics.eps_c128_mean",
+    "exact_subspace": "metrics.eps_dist_c128_mean / (Ni_side ** 2)"
+  },
+  "training_config": {
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "loss_eps": 1e-10,
+    "phase_init": "zero",
+    "target_mode": "polar",
+    "band_width": 0.175
+  },
+  "formula": "log10(eps) = a_N - alpha_N * log10(N/D_eff) - alpha_B * (B - 8) * log10(2)",
+  "parameters": {
+    "a_N": -3.892009231496852,
+    "alpha_N": 2.754727322807301,
+    "alpha_B": 1.8288989049662285,
+    "tol_half_dex": 0.28432956963290745
+  },
+  "cases": [
+    {
+      "config": {
+        "run_id": "s5_p4b_fov6x6_K8M64W6B8_s201",
+        "K": 8,
+        "M_layer": 64,
+        "Ni_side": 6,
+        "No_side": 6,
+        "W": 6,
+        "B": 8,
+        "input_dim": null,
+        "seed": 201,
+        "target_seed": 201,
+        "chunk_size": 8,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 32768,
+        "D_eff": 15552,
+        "N_over_D_eff": 2.1069958847736627,
+        "phi_spec_raw": 14.933333333333332,
+        "phi_spec_eff": 14.933333333333332,
+        "eps_pred": 1.6458322402745696e-05,
+        "tol_band_lo": 8.551769681998046e-06,
+        "tol_band_hi": 3.167489144181827e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_sub10_K6M54W10B7_s201",
+        "K": 6,
+        "M_layer": 54,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 10,
+        "B": 7,
+        "input_dim": 10,
+        "seed": 201,
+        "target_seed": 201,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 17496,
+        "D_eff": 5000,
+        "N_over_D_eff": 3.4992,
+        "phi_spec_raw": 5.669999999999999,
+        "phi_spec_eff": 14.174999999999997,
+        "eps_pred": 1.4456347404352375e-05,
+        "tol_band_lo": 7.511540387879834e-06,
+        "tol_band_hi": 2.7821987166910895e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_fov5x5_K10M44W8B7_s201",
+        "K": 10,
+        "M_layer": 44,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 8,
+        "B": 7,
+        "input_dim": null,
+        "seed": 201,
+        "target_seed": 201,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 19360,
+        "D_eff": 10000,
+        "N_over_D_eff": 1.936,
+        "phi_spec_raw": 9.625,
+        "phi_spec_eff": 9.625,
+        "eps_pred": 7.382410372577973e-05,
+        "tol_band_lo": 3.8359118055524276e-05,
+        "tol_band_hi": 0.00014207830021081014,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_fov6x6_K8M64W6B8_s202",
+        "K": 8,
+        "M_layer": 64,
+        "Ni_side": 6,
+        "No_side": 6,
+        "W": 6,
+        "B": 8,
+        "input_dim": null,
+        "seed": 202,
+        "target_seed": 202,
+        "chunk_size": 8,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 32768,
+        "D_eff": 15552,
+        "N_over_D_eff": 2.1069958847736627,
+        "phi_spec_raw": 14.933333333333332,
+        "phi_spec_eff": 14.933333333333332,
+        "eps_pred": 1.6458322402745696e-05,
+        "tol_band_lo": 8.551769681998046e-06,
+        "tol_band_hi": 3.167489144181827e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_sub10_K6M54W10B7_s202",
+        "K": 6,
+        "M_layer": 54,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 10,
+        "B": 7,
+        "input_dim": 10,
+        "seed": 202,
+        "target_seed": 202,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 17496,
+        "D_eff": 5000,
+        "N_over_D_eff": 3.4992,
+        "phi_spec_raw": 5.669999999999999,
+        "phi_spec_eff": 14.174999999999997,
+        "eps_pred": 1.4456347404352375e-05,
+        "tol_band_lo": 7.511540387879834e-06,
+        "tol_band_hi": 2.7821987166910895e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_fov5x5_K10M44W8B7_s202",
+        "K": 10,
+        "M_layer": 44,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 8,
+        "B": 7,
+        "input_dim": null,
+        "seed": 202,
+        "target_seed": 202,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 19360,
+        "D_eff": 10000,
+        "N_over_D_eff": 1.936,
+        "phi_spec_raw": 9.625,
+        "phi_spec_eff": 9.625,
+        "eps_pred": 7.382410372577973e-05,
+        "tol_band_lo": 3.8359118055524276e-05,
+        "tol_band_hi": 0.00014207830021081014,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_fov6x6_K8M64W6B8_s203",
+        "K": 8,
+        "M_layer": 64,
+        "Ni_side": 6,
+        "No_side": 6,
+        "W": 6,
+        "B": 8,
+        "input_dim": null,
+        "seed": 203,
+        "target_seed": 203,
+        "chunk_size": 8,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 32768,
+        "D_eff": 15552,
+        "N_over_D_eff": 2.1069958847736627,
+        "phi_spec_raw": 14.933333333333332,
+        "phi_spec_eff": 14.933333333333332,
+        "eps_pred": 1.6458322402745696e-05,
+        "tol_band_lo": 8.551769681998046e-06,
+        "tol_band_hi": 3.167489144181827e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_sub10_K6M54W10B7_s203",
+        "K": 6,
+        "M_layer": 54,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 10,
+        "B": 7,
+        "input_dim": 10,
+        "seed": 203,
+        "target_seed": 203,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 17496,
+        "D_eff": 5000,
+        "N_over_D_eff": 3.4992,
+        "phi_spec_raw": 5.669999999999999,
+        "phi_spec_eff": 14.174999999999997,
+        "eps_pred": 1.4456347404352375e-05,
+        "tol_band_lo": 7.511540387879834e-06,
+        "tol_band_hi": 2.7821987166910895e-05,
+        "tol_half_dex": 0.28432956963290745
+      }
+    },
+    {
+      "config": {
+        "run_id": "s5_p4b_fov5x5_K10M44W8B7_s203",
+        "K": 10,
+        "M_layer": 44,
+        "Ni_side": 5,
+        "No_side": 5,
+        "W": 8,
+        "B": 7,
+        "input_dim": null,
+        "seed": 203,
+        "target_seed": 203,
+        "chunk_size": 16,
+        "prop_mode": "rs_exact",
+        "pad_factor": 2,
+        "aperture_outside": 0.0
+      },
+      "prediction": {
+        "N": 19360,
+        "D_eff": 10000,
+        "N_over_D_eff": 1.936,
+        "phi_spec_raw": 9.625,
+        "phi_spec_eff": 9.625,
+        "eps_pred": 7.382410372577973e-05,
+        "tol_band_lo": 3.8359118055524276e-05,
+        "tol_band_hi": 0.00014207830021081014,
+        "tol_half_dex": 0.28432956963290745
+      }
+    }
+  ],
+  "sha256": "494b69967c268c6bcda4c3a0ec9199d0924b086cfe237b18a5107b87cab2f3d5"
+}

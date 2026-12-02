@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "r4d_isoN20k_K16_M36_W11_Bnone_aspect_s2",
+    "out_dir": "./open_suite/results_step4/r4d_isoN20k_K16_M36_W11_Bnone_aspect_s2",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 16,
+    "M_layer": 36,
+    "W": 11,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": null,
+    "dlo_lam": null,
+    "dll_lam": null,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 2,
+    "target_seed": 2,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 20736,
+    "D_full": 13750,
+    "D_eff": 13750.0,
+    "N_over_D_full": 1.5080727272727272,
+    "N_over_D_eff": 1.5080727272727272,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 11.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 27.0,
+    "dll_lam": 13.5,
+    "dlo_lam": 27.0,
+    "sim_size": 72
+  },
+  "metrics": {
+    "eps_c128_mean": 1.024161704183986e-09,
+    "eps_c128_median": 7.947582888641672e-10,
+    "eps_c128_p90": 1.7964785325754161e-09,
+    "eps_c128_max": 2.388995157020366e-09,
+    "rel_eps_c128_mean": 3.11484695895343e-09,
+    "eta_mean": 3.7154320749796597e-10,
+    "eps_dist_c128_mean": 1.024161704183986e-09,
+    "eps_dist_c128_median": 7.947582888641672e-10,
+    "rel_eps_dist_c128_mean": 3.11484695895343e-09
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.114999908073514e-07,
+      5.211250027059577e-07,
+      5.307499577611452e-07,
+      5.403749696597515e-07,
+      5.499999815583578e-07,
+      5.596249934569641e-07,
+      5.692500053555705e-07,
+      5.788749604107579e-07,
+      5.884999723093642e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      5.967106352552344e-10,
+      6.258473422684467e-10,
+      5.439352500072277e-10,
+      6.383975397883472e-10,
+      6.197895632401579e-10,
+      8.730985829841336e-10,
+      7.947582888641672e-10,
+      1.7964785325754161e-09,
+      2.388995157020366e-09,
+      1.1902588681885815e-09,
+      1.1975089858317676e-09
+    ],
+    "rel_eps_c128": [
+      1.8021167428361113e-09,
+      1.925355423675451e-09,
+      1.694193087785322e-09,
+      1.9614881458510054e-09,
+      1.921491950488648e-09,
+      2.52650308166387e-09,
+      2.5568572494218443e-09,
+      5.538645692890151e-09,
+      7.105414689041727e-09,
+      3.5755960508649686e-09,
+      3.655654433968631e-09
+    ],
+    "eta": [
+      1.4278206743828643e-09,
+      8.226217295642051e-10,
+      5.080035188293556e-10,
+      3.3536552120908546e-10,
+      2.430610621220366e-10,
+      1.83466612929258e-10,
+      1.303632668753193e-10,
+      1.150838051315279e-10,
+      1.015066290804931e-10,
+      9.765075831516834e-11,
+      1.2203170403831192e-10
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.0011131560895591974
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 8.49321877467446e-05
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 7.873317372286692e-05
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 1.7248192307306454e-05
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 1.2543890925975631e-10
+    }
+  ],
+  "timing": {
+    "train_sec": 910.9337854385376,
+    "eval_sec": 0.031055688858032227,
+    "total_sec": 912.0693972110748
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2080 Ti",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

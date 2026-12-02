@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "part": "d10",
+  "generated_at_utc": "2026-11-20T22:09:06.843300+00:00",
+  "shared_subspace_runs": [
+    {
+      "run_id": "s5_p5a_shared_Q_d10_M48_W22_B8",
+      "subspace_mode": "shared_across_wavelengths",
+      "d_in": 10,
+      "W": 22,
+      "M_layer": 48,
+      "K": 8,
+      "B": 8,
+      "N_over_D_eff": 1.6756363636363636,
+      "phi_spec_eff": 7.636363636363636,
+      "eps_dist_raw": 0.8585485962868546,
+      "eps_dist_calibrated": 0.03434194385147418,
+      "rel_dist_over_3": 0.034107987020384097,
+      "eta_fov_mean": 3.523898482773258e-08,
+      "eta_coh_mean": 9.084687569880737e-09,
+      "total_sec": 611.3276543617249
+    },
+    {
+      "run_id": "s5_p5a_shared_Q_d10_M48_W46_B8",
+      "subspace_mode": "shared_across_wavelengths",
+      "d_in": 10,
+      "W": 46,
+      "M_layer": 48,
+      "K": 8,
+      "B": 8,
+      "N_over_D_eff": 0.8013913043478261,
+      "phi_spec_eff": 3.6521739130434776,
+      "eps_dist_raw": 4.739897263025654,
+      "eps_dist_calibrated": 0.18959589052102616,
+      "rel_dist_over_3": 0.18738448788762896,
+      "eta_fov_mean": 2.7629217900340733e-08,
+      "eta_coh_mean": 6.81788796430811e-09,
+      "total_sec": 1418.8271219730377
+    }
+  ],
+  "heldout_image_runs": [],
+  "archived_15_image_tail_eval": [],
+  "completed_at_utc": "2026-11-20T22:43:27.254918+00:00"
+}

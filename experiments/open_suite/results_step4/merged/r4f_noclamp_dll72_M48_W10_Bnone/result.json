@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "r4f_noclamp_dll72_M48_W10_Bnone",
+    "out_dir": "./open_suite/results_step4/r4f_noclamp_dll72_M48_W10_Bnone",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 8,
+    "M_layer": 48,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": 36.0,
+    "dlo_lam": 36.0,
+    "dll_lam": 72.0,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "loss_eps": 1e-30,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 18432,
+    "D_full": 12500,
+    "D_eff": 12500.0,
+    "N_over_D_full": 1.47456,
+    "N_over_D_eff": 1.47456,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 36.0,
+    "dll_lam": 72.0,
+    "dlo_lam": 36.0,
+    "sim_size": 96
+  },
+  "metrics": {
+    "eps_c128_mean": 0.11369578540905542,
+    "eps_c128_median": 0.11274988427953858,
+    "eps_c128_p90": 0.11944548832699446,
+    "eps_c128_max": 0.12224827605544597,
+    "rel_eps_c128_mean": 0.34421221349023523,
+    "eta_mean": 4.3241404638929205e-16,
+    "eps_dist_c128_mean": 0.11369578540905542,
+    "eps_dist_c128_median": 0.11274988427953858,
+    "rel_eps_dist_c128_mean": 0.34421221349023523
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.11482251655601408,
+      0.10286074803980355,
+      0.12224827605544597,
+      0.11236922944533272,
+      0.11663794705256925,
+      0.11274988427953858,
+      0.11002461891601964,
+      0.11913406746827764,
+      0.11183815303036955,
+      0.11427241324718335
+    ],
+    "rel_eps_c128": [
+      0.3445418550859954,
+      0.341772509826895,
+      0.34635641143559204,
+      0.34332271679319565,
+      0.3436044188382715,
+      0.34409461717183387,
+      0.34452230774448883,
+      0.3436373823661978,
+      0.34383934239873265,
+      0.34643057324114923
+    ],
+    "eta": [
+      2.2977695863463212e-15,
+      7.022540861882342e-16,
+      3.046857392923506e-16,
+      1.5284291637447705e-16,
+      9.353578118300518e-17,
+      7.169847800922028e-17,
+      6.955939821901707e-17,
+      9.272796646371894e-17,
+      1.4732135692320712e-16,
+      3.917451548933689e-16
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.024394366890192032
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.0198092982172966
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.017829878255724907
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.015206441283226013
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 0.013467113487422466
+    }
+  ],
+  "timing": {
+    "train_sec": 704.2624280452728,
+    "eval_sec": 0.024838685989379883,
+    "total_sec": 714.0041472911835
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2080 Ti",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

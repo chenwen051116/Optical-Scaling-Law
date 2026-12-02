@@ -1,0 +1,507 @@
+{
+  "generated_at_utc": "2026-11-20T23:08:51.499290+00:00",
+  "preregistered_manifest": {
+    "path": "open_suite/analysis/PREREGISTERED_PREDICTIONS.json",
+    "preregistered_at_utc": "2026-11-19T18:30:05.404312+00:00",
+    "sha256": "56bc04117d55b68384a46c03c98a93ac2316cd776a9892814a7f22ed9341f4f3",
+    "parameters": {
+      "a_N": -3.892009231496852,
+      "alpha_N": 2.754727322807301,
+      "alpha_B": 1.8288989049662285,
+      "pi95_half_dex": 0.28432956963290745
+    }
+  },
+  "pre_step3_fit_snapshot": {
+    "source_file": "open_suite/analysis/unified_scaling_fit.json",
+    "generated_at": "2026-11-19T18:30:05.008994+00:00",
+    "n_results_loaded_at_snapshot": 154,
+    "historical_154_ids_enumerated": false,
+    "historical_154_ids_note": "The 154-run intermediate directory count reflects an unarchived in-flight snapshot while final Step-2 jobs were running and is not reconstructed per-timestamp; the exact fitted regression inputs in exact_fit_source_run_ids (10+7 points) are preserved and match the complete 177-run archive identically.",
+    "fit_loader_directory": "open_suite/results/merged",
+    "exact_fit_source_run_ids": {
+      "overparam_B8_vs_NoverD": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M36_W6_B8_s0",
+        "m1_M48_W10_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W5_B8_s0",
+        "m1_M96_W20_B8_s0"
+      ],
+      "far_overparam_B8_vs_NoverD": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W5_B8_s0",
+        "m1_M96_W20_B8_s0"
+      ],
+      "precision_M48_W10": [
+        "m1_M48_W10_B8_s0",
+        "m2_M48_W10_B10_s0",
+        "m2_M48_W10_B12_s0",
+        "m2_M48_W10_B3_s0",
+        "m2_M48_W10_B4_s0",
+        "m2_M48_W10_B5_s0",
+        "m2_M48_W10_B6_s0"
+      ],
+      "precision_M48_W4": [
+        "m1_M48_W4_B8_s0",
+        "m2_M48_W4_B10_s0",
+        "m2_M48_W4_B4_s0",
+        "m2_M48_W4_B6_s0"
+      ],
+      "opt_budget_cliff_W15": [
+        "m1_M48_W15_B8_s0",
+        "m4_ep_M48_W15_B8_ep100_s0",
+        "m4_ep_M48_W15_B8_ep200_s0",
+        "m4_ep_M48_W15_B8_ep25_s0",
+        "m4_ep_M48_W15_B8_ep400_s0"
+      ],
+      "finite_dataset_M48_W10_B8": [
+        "m4_ndata1000_M48_W10_B8",
+        "m4_ndata100_M48_W10_B8",
+        "m4_ndata250_M48_W10_B8",
+        "m4_ndata25_M48_W10_B8",
+        "m4_ndata5000_M48_W10_B8",
+        "m4_ndata50_M48_W10_B8"
+      ],
+      "finite_dataset_M48_W10_Bnone": [
+        "m4_ndata1000_M48_W10_Bnone",
+        "m4_ndata100_M48_W10_Bnone",
+        "m4_ndata250_M48_W10_Bnone",
+        "m4_ndata25_M48_W10_Bnone",
+        "m4_ndata5000_M48_W10_Bnone",
+        "m4_ndata50_M48_W10_Bnone"
+      ]
+    },
+    "note": "The fit loader reads open_suite/results/merged only (not Step-1 pilots in patch_controls/results_step1). At the snapshot timestamp unified_scaling_fit.json loaded 154 completed Step-2 runs before the final 23 Step-2 runs finished; all regression source_run_ids for overparam_B8_vs_NoverD (10/10), far_overparam (8/8), and precision_M48_W10 (7/7) match the completed 177-run archive identically."
+  },
+  "completed_suite_inventory": {
+    "step1_pilots_count": 14,
+    "step1_pilot_ids": [
+      "p1a_rs2M_M50_K8_W13_B8_s0",
+      "p1a_rs2M_M50_K8_W13_Bnone_s0",
+      "p1a_rs2M_M50_K8_W16_B8_s0",
+      "p1a_rs2M_M50_K8_W16_Bnone_s0",
+      "p1a_rs2M_M50_K8_W19_B8_s0",
+      "p1a_rs2M_M50_K8_W19_Bnone_s0",
+      "p1a_rs2M_M50_K8_W8_B8_s0",
+      "p1a_rs2M_M50_K8_W8_Bnone_s0",
+      "p1b_isoN_K16_M36_W11_Bnone_s0",
+      "p1b_isoN_K16_M36_W17_Bnone_s0",
+      "p1b_isoN_K4_M72_W11_Bnone_s0",
+      "p1b_isoN_K4_M72_W17_Bnone_s0",
+      "p1c_blasm4M_M50_K8_W13_Bnone_s0",
+      "p1c_blasm4M_M50_K8_W16_Bnone_s0"
+    ],
+    "step2_merged_count": 177,
+    "step2_merged_ids": [
+      "m1_M36_W10_B8_s0",
+      "m1_M36_W10_Bnone_s0",
+      "m1_M36_W12_B8_s0",
+      "m1_M36_W12_Bnone_s0",
+      "m1_M36_W2_B8_s0",
+      "m1_M36_W2_Bnone_s0",
+      "m1_M36_W4_B8_s0",
+      "m1_M36_W4_Bnone_s0",
+      "m1_M36_W6_B8_s0",
+      "m1_M36_W6_Bnone_s0",
+      "m1_M36_W8_B8_s0",
+      "m1_M36_W8_Bnone_s0",
+      "m1_M48_W10_B8_randinit",
+      "m1_M48_W10_B8_s0",
+      "m1_M48_W10_B8_s1t10",
+      "m1_M48_W10_B8_s2t20",
+      "m1_M48_W10_Bnone_s0",
+      "m1_M48_W13_B8_s0",
+      "m1_M48_W13_Bnone_s0",
+      "m1_M48_W15_B8_randinit",
+      "m1_M48_W15_B8_s0",
+      "m1_M48_W15_B8_s0t10_decouple",
+      "m1_M48_W15_B8_s1t0_decouple",
+      "m1_M48_W15_B8_s1t10",
+      "m1_M48_W15_B8_s2t20",
+      "m1_M48_W15_Bnone_s0",
+      "m1_M48_W18_B8_s0",
+      "m1_M48_W18_Bnone_s0",
+      "m1_M48_W22_B8_s0",
+      "m1_M48_W22_B8_s1t10",
+      "m1_M48_W22_B8_s2t20",
+      "m1_M48_W22_Bnone_s0",
+      "m1_M48_W2_B8_s0",
+      "m1_M48_W2_Bnone_s0",
+      "m1_M48_W4_B8_s0",
+      "m1_M48_W4_Bnone_s0",
+      "m1_M48_W6_B8_s0",
+      "m1_M48_W6_Bnone_s0",
+      "m1_M72_W10_B8_s0",
+      "m1_M72_W10_Bnone_s0",
+      "m1_M72_W22_B8_s0",
+      "m1_M72_W22_Bnone_s0",
+      "m1_M72_W30_B8_s0",
+      "m1_M72_W33_B8_s0",
+      "m1_M72_W33_Bnone_s0",
+      "m1_M72_W40_B8_s0",
+      "m1_M72_W46_B8_s0",
+      "m1_M72_W46_Bnone_s0",
+      "m1_M72_W5_B8_s0",
+      "m1_M96_W20_B8_s0",
+      "m1_M96_W40_B8_s0",
+      "m1_M96_W59_B8_s0",
+      "m1_M96_W74_B8_s0",
+      "m2_M48_W10_B10_s0",
+      "m2_M48_W10_B12_s0",
+      "m2_M48_W10_B2_s0",
+      "m2_M48_W10_B3_s0",
+      "m2_M48_W10_B4_s0",
+      "m2_M48_W10_B4_s1t10",
+      "m2_M48_W10_B5_s0",
+      "m2_M48_W10_B6_s0",
+      "m2_M48_W10_B6_s1t10",
+      "m2_M48_W14_B10_s0",
+      "m2_M48_W14_B2_s0",
+      "m2_M48_W14_B4_s0",
+      "m2_M48_W14_B6_s0",
+      "m2_M48_W14_B8_s0",
+      "m2_M48_W14_Bnone_s0",
+      "m2_M48_W19_B10_s0",
+      "m2_M48_W19_B2_s0",
+      "m2_M48_W19_B4_s0",
+      "m2_M48_W19_B6_s0",
+      "m2_M48_W19_B8_s0",
+      "m2_M48_W19_Bnone_s0",
+      "m2_M48_W4_B10_s0",
+      "m2_M48_W4_B2_s0",
+      "m2_M48_W4_B4_s0",
+      "m2_M48_W4_B6_s0",
+      "m3_bw_0p01_M48_W12_B8",
+      "m3_bw_0p0227_M48_W12_B8",
+      "m3_bw_0p05_M48_W12_B8",
+      "m3_bw_0p175_M48_W12_B8",
+      "m3_bw_0p1_M48_W12_B8",
+      "m3_bw_0p3_M48_W12_B8",
+      "m3_dll_broad_d12_W10_Bnone",
+      "m3_dll_broad_d24_W10_Bnone",
+      "m3_dll_broad_d36_W10_Bnone",
+      "m3_dll_broad_d54_W10_Bnone",
+      "m3_dll_broad_d72_W10_Bnone",
+      "m3_dll_narrow_d12_W10_Bnone",
+      "m3_dll_narrow_d24_W10_Bnone",
+      "m3_dll_narrow_d36_W10_Bnone",
+      "m3_dll_narrow_d54_W10_Bnone",
+      "m3_dll_narrow_d72_W10_Bnone",
+      "m3_isoN20k_K16_M36_W11_B8_s0",
+      "m3_isoN20k_K16_M36_W15_B8_s0",
+      "m3_isoN20k_K16_M36_W15_Bnone_s0",
+      "m3_isoN20k_K16_M36_W17_B8_s0",
+      "m3_isoN20k_K16_M36_W21_B8_s0",
+      "m3_isoN20k_K4_M72_W11_B8_s0",
+      "m3_isoN20k_K4_M72_W15_B8_s0",
+      "m3_isoN20k_K4_M72_W15_Bnone_s0",
+      "m3_isoN20k_K4_M72_W17_B8_s0",
+      "m3_isoN20k_K4_M72_W21_B8_s0",
+      "m3_isoN20k_K9_M48_W11_B8_s0",
+      "m3_isoN20k_K9_M48_W15_B8_s0",
+      "m3_isoN20k_K9_M48_W15_Bnone_s0",
+      "m3_isoN20k_K9_M48_W17_B8_s0",
+      "m3_isoN20k_K9_M48_W21_B8_s0",
+      "m3_isoN23k_K2_M108_W12_Bnone_s0",
+      "m3_isoN23k_K2_M108_W18_Bnone_s0",
+      "m3_isoN23k_K8_M54_W12_Bnone_s0",
+      "m3_isoN23k_K8_M54_W18_Bnone_s0",
+      "m4_ep_M48_W10_B8_ep100_s0",
+      "m4_ep_M48_W10_B8_ep200_s0",
+      "m4_ep_M48_W10_B8_ep25_s0",
+      "m4_ep_M48_W10_B8_ep400_s0",
+      "m4_ep_M48_W15_B8_ep100_s0",
+      "m4_ep_M48_W15_B8_ep200_s0",
+      "m4_ep_M48_W15_B8_ep25_s0",
+      "m4_ep_M48_W15_B8_ep400_s0",
+      "m4_ep_M48_W22_B8_ep100_s0",
+      "m4_ep_M48_W22_B8_ep200_s0",
+      "m4_ep_M48_W22_B8_ep25_s0",
+      "m4_ep_M48_W22_B8_ep400_s0",
+      "m4_lr0p005_M48_W10_B8",
+      "m4_lr0p005_M48_W15_B8",
+      "m4_lr0p005_M48_W22_B8",
+      "m4_lr0p08_M48_W10_B8",
+      "m4_lr0p08_M48_W15_B8",
+      "m4_lr0p08_M48_W22_B8",
+      "m4_ndata1000_M48_W10_B8",
+      "m4_ndata1000_M48_W10_Bnone",
+      "m4_ndata100_M48_W10_B8",
+      "m4_ndata100_M48_W10_Bnone",
+      "m4_ndata250_M48_W10_B8",
+      "m4_ndata250_M48_W10_Bnone",
+      "m4_ndata25_M48_W10_B8",
+      "m4_ndata25_M48_W10_Bnone",
+      "m4_ndata5000_M48_W10_B8",
+      "m4_ndata5000_M48_W10_Bnone",
+      "m4_ndata50_M48_W10_B8",
+      "m4_ndata50_M48_W10_Bnone",
+      "m5_fmnist_pca_complex_M48_W10_B8",
+      "m5_fmnist_pca_complex_M48_W15_B8",
+      "m5_fmnist_pca_complex_M48_W22_B8",
+      "m5_fmnist_pca_complex_M48_W32_B8",
+      "m5_fmnist_pca_complex_M48_W46_B8",
+      "m5_fmnist_spatial_M48_W10_B8",
+      "m5_fmnist_spatial_M48_W15_B8",
+      "m5_fmnist_spatial_M48_W22_B8",
+      "m5_fmnist_spatial_M48_W32_B8",
+      "m5_fmnist_spatial_M48_W46_B8",
+      "m5_lowrank_r5_M48_W10_B8",
+      "m5_lowrank_r5_M48_W15_B8",
+      "m5_lowrank_r5_M48_W20_B8",
+      "m5_mnist_spatial_M48_W10_B8",
+      "m5_mnist_spatial_M48_W15_B8",
+      "m5_mnist_spatial_M48_W22_B8",
+      "m5_mnist_spatial_M48_W32_B8",
+      "m5_mnist_spatial_M48_W46_B8",
+      "m5_smooth_sf0p05_M48_W24_B8",
+      "m5_smooth_sf0p15_M48_W24_B8",
+      "m5_smooth_sf0p35_M48_W24_B8",
+      "m5_smooth_sf0p7_M48_W24_B8",
+      "m5_subspace_d10_M48_W22_B8",
+      "m5_subspace_d10_M48_W32_B8",
+      "m5_subspace_d10_M48_W37_B8",
+      "m5_subspace_d10_M48_W46_B8",
+      "m5_subspace_d15_M48_W15_B8",
+      "m5_subspace_d15_M48_W20_B8",
+      "m5_subspace_d15_M48_W25_B8",
+      "m5_subspace_d15_M48_W32_B8",
+      "m5_subspace_d5_M48_W45_B8",
+      "m5_subspace_d5_M48_W65_B8",
+      "m5_subspace_d5_M48_W74_B8",
+      "m5_subspace_d5_M48_W90_B8"
+    ],
+    "step3_merged_count": 24,
+    "step4_merged_count": 46,
+    "primary_suite_total": 261,
+    "legacy_archive_records_total": 195,
+    "legacy_archive_unique_ids": 183,
+    "legacy_sets_counts": {
+      "setA": 78,
+      "setB": 45,
+      "setC": 60,
+      "setE": 12
+    },
+    "legacy_duplicate_records_count": 12,
+    "legacy_duplicate_details": [
+      {
+        "run_id": "st2a_K16_M54_W24_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "a558266912b7328864894304a6c86af534737bc5fecdb79f9ee8b703aa5d13fa"
+      },
+      {
+        "run_id": "st2a_K16_M54_W36_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "671fa29448f384360001fa33234c91412d86b628383a3abca77ba7606fa51ce8"
+      },
+      {
+        "run_id": "st2a_K8_M75_W24_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "255b7e1031f61bc987cf76f96cb13f83fc1cfe6648d09ec61435baab1ce68a37"
+      },
+      {
+        "run_id": "st2a_K8_M75_W36_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "8eaef5f361954188cb4bed5d801e9aba0d7e59177311bc8909f39442bea8b092"
+      },
+      {
+        "run_id": "st2b_K8_M75_W20_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "920a75e13cc07facecdb967d5460bfa45cc757a6b5fa0aecaa91113c365993ef"
+      },
+      {
+        "run_id": "st2b_K8_M75_W28_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "0c351e9367b107781cda191f428823db5429bdf45c580da01575f9141dc0578e"
+      },
+      {
+        "run_id": "st2b_K8_M75_W36_B8_s1",
+        "locations": [
+          "setB",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "04a27a4c7b85e4e23bd8c623aea01125f82ff9cdd43327b867df272ac2d610f6"
+      },
+      {
+        "run_id": "st4b_M75_polar_bw0227_W24_B8_s1",
+        "locations": [
+          "setC",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "d487126d34c7261e453d1b96fc247665fa585ef6bcea23f8359e43eb8c8d7d3e"
+      },
+      {
+        "run_id": "st4b_M75_polar_bw0227_W32_B8_s1",
+        "locations": [
+          "setC",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "09924c5d9bb28178a0f05cfca2b7da22fa776060e8fb84f9f4f7a7fcc6f0ced1"
+      },
+      {
+        "run_id": "st4b_M75_polar_bw0227_W40_B8_s1",
+        "locations": [
+          "setC",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "3a85287ba36e87d81ed882de5b174644288e0187073c821c863a6d0b4ca81689"
+      },
+      {
+        "run_id": "st4b_M75_smooth_spectral_bw0227_W32_B8_s1",
+        "locations": [
+          "setC",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "80b0165dcb1d962d29b3bf76a8910df37a8d5ea11397511eb2ebebe0cd2e6d63"
+      },
+      {
+        "run_id": "st4b_M75_smooth_spectral_bw0227_W40_B8_s1",
+        "locations": [
+          "setC",
+          "setE"
+        ],
+        "byte_identical": true,
+        "sha256": "b592f349a8fb8d57e1c9cc549a119ae929b3ddef1b90ccd66a53b1fe2361b846"
+      }
+    ]
+  },
+  "spatial_fit_sensitivity": {
+    "all_12": {
+      "n": 12,
+      "alpha_N": 4.278137053008244,
+      "intercept_log10": -2.8894352076670495,
+      "r2_log": 0.6297295212083617,
+      "rms_dex": 0.7959541701015884,
+      "run_ids": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M36_W6_B8_s0",
+        "m1_M48_W10_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W22_B8_s0",
+        "m1_M72_W5_B8_s0",
+        "m1_M96_W20_B8_s0",
+        "m1_M96_W40_B8_s0"
+      ]
+    },
+    "phi_ge_4.5": {
+      "n": 11,
+      "alpha_N": 3.1931403065788424,
+      "intercept_log10": -3.6013604327489377,
+      "r2_log": 0.8793015463811489,
+      "rms_dex": 0.2828252369729506,
+      "run_ids": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M36_W6_B8_s0",
+        "m1_M48_W10_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W22_B8_s0",
+        "m1_M72_W5_B8_s0",
+        "m1_M96_W20_B8_s0"
+      ]
+    },
+    "phi_ge_5.0": {
+      "n": 10,
+      "alpha_N": 2.754727322807301,
+      "intercept_log10": -3.892009231496852,
+      "r2_log": 0.9694870296039291,
+      "rms_dex": 0.1137232949773255,
+      "run_ids": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M36_W6_B8_s0",
+        "m1_M48_W10_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W5_B8_s0",
+        "m1_M96_W20_B8_s0"
+      ]
+    },
+    "phi_ge_7.0": {
+      "n": 8,
+      "alpha_N": 2.568573446473852,
+      "intercept_log10": -4.032418577369843,
+      "r2_log": 0.9847416350950984,
+      "rms_dex": 0.0736822116960308,
+      "run_ids": [
+        "m1_M36_W2_B8_s0",
+        "m1_M36_W4_B8_s0",
+        "m1_M36_W6_B8_s0",
+        "m1_M48_W2_B8_s0",
+        "m1_M48_W4_B8_s0",
+        "m1_M48_W6_B8_s0",
+        "m1_M72_W10_B8_s0",
+        "m1_M72_W5_B8_s0"
+      ]
+    }
+  },
+  "leave_one_aperture_out_phi_ge_5": {
+    "M36": {
+      "n": 7,
+      "alpha_N": 2.8271574698472492,
+      "intercept_log10": -3.822097915115496
+    },
+    "M48": {
+      "n": 6,
+      "alpha_N": 2.667421194048268,
+      "intercept_log10": -3.943047371438806
+    },
+    "M72": {
+      "n": 8,
+      "alpha_N": 2.7901817043066157,
+      "intercept_log10": -3.8790347786790047
+    },
+    "M96": {
+      "n": 9,
+      "alpha_N": 2.7495153427097554,
+      "intercept_log10": -3.9098908585061793
+    }
+  }
+}

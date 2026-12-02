@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "m3_isoN20k_K16_M36_W11_B8_s0",
+    "out_dir": "./open_suite/results/m3_isoN20k_K16_M36_W11_B8_s0",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 16,
+    "M_layer": 36,
+    "W": 11,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": 8,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": 75.0,
+    "dlo_lam": 75.0,
+    "dll_lam": 37.5,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 20736,
+    "D_full": 13750,
+    "D_eff": 13750.0,
+    "N_over_D_full": 1.5080727272727272,
+    "N_over_D_eff": 1.5080727272727272,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 11.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 75.0,
+    "dll_lam": 37.5,
+    "dlo_lam": 75.0,
+    "sim_size": 72
+  },
+  "metrics": {
+    "eps_c128_mean": 0.21036833455301007,
+    "eps_c128_median": 0.20977947328407529,
+    "eps_c128_p90": 0.21988483841760137,
+    "eps_c128_max": 0.22650991368623347,
+    "rel_eps_c128_mean": 0.6391181193952022,
+    "eta_mean": 8.072169271223919e-11,
+    "eps_dist_c128_mean": 0.21036833455301007,
+    "eps_dist_c128_median": 0.20977947328407529,
+    "rel_eps_dist_c128_mean": 0.6391181193952022
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.114999908073514e-07,
+      5.211250027059577e-07,
+      5.307499577611452e-07,
+      5.403749696597515e-07,
+      5.499999815583578e-07,
+      5.596249934569641e-07,
+      5.692500053555705e-07,
+      5.788749604107579e-07,
+      5.884999723093642e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.21398339799038668,
+      0.19389027244569673,
+      0.22650991368623347,
+      0.2100292088480818,
+      0.2181834527409645,
+      0.20977947328407529,
+      0.20325223640623835,
+      0.21988483841760137,
+      0.20552684222450934,
+      0.20932637082189995,
+      0.20368567321742354
+    ],
+    "rel_eps_c128": [
+      0.6420886696490987,
+      0.644233746182202,
+      0.6417526969735501,
+      0.6417041297122105,
+      0.6427479252991122,
+      0.6402134069710305,
+      0.6364478262301891,
+      0.6342488920388684,
+      0.6318793038058621,
+      0.6345980852041525,
+      0.6403846312809484
+    ],
+    "eta": [
+      4.267898429419698e-10,
+      1.5354969099376648e-10,
+      6.872050614405873e-11,
+      5.079499382104492e-11,
+      3.547181989182383e-11,
+      2.974082932925355e-11,
+      2.6866592429320248e-11,
+      2.3796573515809933e-11,
+      2.1279880359975792e-11,
+      2.2557335033957635e-11,
+      2.8370555373650238e-11
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.03209429979324341
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.02791672945022583
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.02717803604900837
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.026069751009345055
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 0.0250861793756485
+    }
+  ],
+  "timing": {
+    "train_sec": 275.67822647094727,
+    "eval_sec": 0.010655879974365234,
+    "total_sec": 276.5166916847229
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5090",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

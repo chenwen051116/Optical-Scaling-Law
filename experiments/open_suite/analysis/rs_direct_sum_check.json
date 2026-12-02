@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-11-20T05:20:27.233168+00:00",
+  "precision": "complex128",
+  "cases": [
+    {
+      "M": 16,
+      "dx_lam": 0.5,
+      "d_lam": 6.0,
+      "wavelength_m": 5.5e-07,
+      "max_abs_err": 5.226604091682146e-15,
+      "max_rel_err": 2.6170900162653847e-15,
+      "frobenius_rel_err": 2.3070375587002382e-15
+    },
+    {
+      "M": 16,
+      "dx_lam": 0.5,
+      "d_lam": 18.0,
+      "wavelength_m": 5.5e-07,
+      "max_abs_err": 2.3328825485004725e-15,
+      "max_rel_err": 4.636903572962776e-15,
+      "frobenius_rel_err": 3.0731370628845245e-15
+    },
+    {
+      "M": 32,
+      "dx_lam": 0.5,
+      "d_lam": 12.0,
+      "wavelength_m": 5.5e-07,
+      "max_abs_err": 8.587256178528197e-15,
+      "max_rel_err": 4.714107647244164e-15,
+      "frobenius_rel_err": 4.382378266289869e-15
+    },
+    {
+      "M": 32,
+      "dx_lam": 0.5,
+      "d_lam": 18.0,
+      "wavelength_m": 5.5e-07,
+      "max_abs_err": 7.474013367209255e-15,
+      "max_rel_err": 4.5072014431536846e-15,
+      "frobenius_rel_err": 4.408032978434798e-15
+    }
+  ],
+  "overall_max_rel_err": 4.714107647244164e-15
+}

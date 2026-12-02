@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "generated_at_utc": "2026-11-24T20:16:30.477237+00:00",
+  "n_trained_runs": 0,
+  "hostname": "anonymous-gpu-host",
+  "device_name": "CPU",
+  "torch_version": "2.7.1+cpu",
+  "detunings_nm": [
+    0.0,
+    0.01,
+    0.1,
+    -0.1,
+    1.0
+  ],
+  "notes": "Zero-training CPU forward control holding archived physical height map, n=1.72, and fixed per-channel target matrices constant while shifting all discrete design wavelengths by a common offset delta_lambda_nm.",
+  "masks": [
+    {
+      "tag": "m1_M48_W10_Bnone_s0",
+      "archived_npz": "open_suite/results_step5/archived_masks/m1_M48_W10_Bnone_s0.npz",
+      "h_eff_sha256": "87227b1ee284e4162f7a2319a1c60ce8bba411e3437698ae72b154cd4e8cb3f8",
+      "K": 8,
+      "M_layer": 48,
+      "W": 10,
+      "B": null,
+      "q_train": 1,
+      "seed": 0,
+      "nominal_wavelengths_nm": [
+        501.8749789087451,
+        512.5694428897987,
+        523.2638500274334,
+        533.9583140084869,
+        544.6527779895405,
+        555.3471851271752,
+        566.0416491082287,
+        576.7361130892823,
+        587.430520226917,
+        598.1249842079706
+      ],
+      "grid_evaluations": [
+        {
+          "q_eval": 1,
+          "nominal_mse": 3.516547606973386e-13,
+          "detunings": [
+            {
+              "delta_lambda_nm": 0.0,
+              "frozen_mse": 3.516547606973386e-13,
+              "refit_mse": 3.516547606973386e-13,
+              "phase_only_mse": 3.5165476069757243e-13,
+              "amp_only_mse": 3.5165476069757243e-13,
+              "frozen_over_refit": 1.0,
+              "eta_fov_mean": 5.484713652702293e-07,
+              "eta_coh_mean": 1.3844128897038204e-07
+            },
+            {
+              "delta_lambda_nm": 0.01,
+              "frozen_mse": 0.00023353648319813063,
+              "refit_mse": 9.360726827899787e-07,
+              "phase_only_mse": 9.756273891304335e-07,
+              "amp_only_mse": 0.0002335336931448103,
+              "frozen_over_refit": 249.48541656196144,
+              "eta_fov_mean": 5.482450834748607e-07,
+              "eta_coh_mean": 1.3836544684725276e-07
+            },
+            {
+              "delta_lambda_nm": 0.1,
+              "frozen_mse": 0.023167085276715304,
+              "refit_mse": 9.361303972891462e-05,
+              "phase_only_mse": 9.752934605136268e-05,
+              "amp_only_mse": 0.023196477463679283,
+              "frozen_over_refit": 247.4771179720553,
+              "eta_fov_mean": 5.462160052101904e-07,
+              "eta_coh_mean": 1.3768811632052611e-07
+            },
+            {
+              "delta_lambda_nm": -0.1,
+              "frozen_mse": 0.023258739179373815,
+              "refit_mse": 9.358101332196137e-05,
+              "phase_only_mse": 9.759731844037541e-05,
+              "amp_only_mse": 0.023214431873028372,
+              "frozen_over_refit": 248.54121956719086,
+              "eta_fov_mean": 5.507430555087544e-07,
+              "eta_coh_mean": 1.3920594233068403e-07
+            },
+            {
+              "delta_lambda_nm": 1.0,
+              "frozen_mse": 1.1879213478521542,
+              "refit_mse": 0.009274928179650959,
+              "phase_only_mse": 0.009679291860790046,
+              "amp_only_mse": 1.1837477258874411,
+              "frozen_over_refit": 128.07876512277844,
+              "eta_fov_mean": 5.267600772623387e-07,
+              "eta_coh_mean": 1.3150426471318328e-07
+            }
+          ]
+        },
+        {
+          "q_eval": 2,
+          "nominal_mse": 0.15902105601339192,
+          "detunings": [
+            {
+              "delta_lambda_nm": 0.0,
+              "frozen_mse": 0.15902105601339192,
+              "refit_mse": 0.15902105601339192,
+              "phase_only_mse": 0.15902105601339186,
+              "amp_only_mse": 0.15902105601339186,
+              "frozen_over_refit": 1.0,
+              "eta_fov_mean": 4.480384159232136e-08,
+              "eta_coh_mean": 1.6267160541247976e-08
+            },
+            {
+              "delta_lambda_nm": 0.01,
+              "frozen_mse": 0.159155779131477,
+              "refit_mse": 0.15904979747638065,
+              "phase_only_mse": 0.15904980250836728,
+              "amp_only_mse": 0.15915576375232687,
+              "frozen_over_refit": 1.0006663425969597,
+              "eta_fov_mean": 4.4805334543531484e-08,
+              "eta_coh_mean": 1.6268285370777177e-08
+            },
+            {
+              "delta_lambda_nm": 0.1,
+              "frozen_mse": 0.16985708413505013,
+              "refit_mse": 0.15933118181364478,
+              "phase_only_mse": 0.1593317159607768,
+              "amp_only_mse": 0.1698455037341177,
+              "frozen_over_refit": 1.0660630405272242,
+              "eta_fov_mean": 4.481913986438892e-08,
+              "eta_coh_mean": 1.6278686930634046e-08
+            },
+            {
+              "delta_lambda_nm": -0.1,
+              "frozen_mse": 0.16931931148545704,
+              "refit_mse": 0.15876151073113087,
+              "phase_only_mse": 0.15876197835013448,
+              "amp_only_mse": 0.1693282235048707,
+              "frozen_over_refit": 1.0665010096320275,
+              "eta_fov_mean": 4.4789356403635266e-08,
+              "eta_coh_mean": 1.6256247320613438e-08
+            },
+            {
+              "delta_lambda_nm": 1.0,
+              "frozen_mse": 0.7532873367784727,
+              "refit_mse": 0.16432722426091861,
+              "phase_only_mse": 0.16442030466320204,
+              "amp_only_mse": 0.7423615803226091,
+              "frozen_over_refit": 4.584069013314579,
+              "eta_fov_mean": 4.4996236590161726e-08,
+              "eta_coh_mean": 1.641209848223738e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "s6_M36_W4_B8_qtr2_s0",
+      "archived_npz": "open_suite/results_step6/archived_masks_q2/s6_M36_W4_B8_qtr2_s0.npz",
+      "h_eff_sha256": "8b40b34fae2bcf91e8f3dc8a84e769823eefa66cef15d3d7a4f33d174dabcaf7",
+      "K": 8,
+      "M_layer": 36,
+      "W": 4,
+      "B": 8,
+      "q_train": 2,
+      "seed": 0,
+      "nominal_wavelengths_nm": [
+        501.8749789087451,
+        533.9583140084869,
+        566.0416491082287,
+        598.1249842079706
+      ],
+      "grid_evaluations": [
+        {
+          "q_eval": 2,
+          "nominal_mse": 1.3589283657145366e-05,
+          "detunings": [
+            {
+              "delta_lambda_nm": 0.0,
+              "frozen_mse": 1.3589283657145366e-05,
+              "refit_mse": 1.3589283657145366e-05,
+              "phase_only_mse": 1.358928365714536e-05,
+              "amp_only_mse": 1.358928365714536e-05,
+              "frozen_over_refit": 1.0,
+              "eta_fov_mean": 3.322259783785529e-06,
+              "eta_coh_mean": 1.6560815287287114e-06
+            },
+            {
+              "delta_lambda_nm": 0.01,
+              "frozen_mse": 0.00013304557688960622,
+              "refit_mse": 1.3546077884040836e-05,
+              "phase_only_mse": 1.3548466396015475e-05,
+              "amp_only_mse": 0.00013304510332791324,
+              "frozen_over_refit": 9.821704705120027,
+              "eta_fov_mean": 3.32221512757029e-06,
+              "eta_coh_mean": 1.6560663514050043e-06
+            },
+            {
+              "delta_lambda_nm": 0.1,
+              "frozen_mse": 0.011924856982862941,
+              "refit_mse": 1.9305502228519117e-05,
+              "phase_only_mse": 1.9546800235894177e-05,
+              "amp_only_mse": 0.01192648001698556,
+              "frozen_over_refit": 617.6921398733107,
+              "eta_fov_mean": 3.3217900953472618e-06,
+              "eta_coh_mean": 1.655912225864914e-06
+            },
+            {
+              "delta_lambda_nm": -0.1,
+              "frozen_mse": 0.011939982469767041,
+              "refit_mse": 2.153804398778833e-05,
+              "phase_only_mse": 2.177388284993153e-05,
+              "amp_only_mse": 0.011937799101301485,
+              "frozen_over_refit": 554.3670760695256,
+              "eta_fov_mean": 3.3226779637953595e-06,
+              "eta_coh_mean": 1.656211788660741e-06
+            },
+            {
+              "delta_lambda_nm": 1.0,
+              "frozen_mse": 0.8526771612657134,
+              "refit_mse": 0.0006851280488059839,
+              "phase_only_mse": 0.0007116012857578363,
+              "amp_only_mse": 0.8531556902247621,
+              "frozen_over_refit": 1244.5515298223856,
+              "eta_fov_mean": 3.315304425082633e-06,
+              "eta_coh_mean": 1.652676684688395e-06
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "total_sec": 8.102678298950195
+}

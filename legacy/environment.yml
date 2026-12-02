@@ -1,0 +1,16 @@
+# GPU env for training sweeps (main.py / sweep.py / fleet drivers / compute_eta.py).
+# Versions are the ones every campaign in this package was run with (2026-08..09).
+# Pick the pytorch wheel that matches the new machine's CUDA driver; the physics
+# only needs torch.fft + complex64 autograd, so any torch >= 2.1 should behave.
+name: d2nn_osl
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy>=1.17
+  - matplotlib>=3.9
+  - pytest
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130   # change cu130 to your CUDA (cu121, cu124, ...)
+      - torch==2.12.0

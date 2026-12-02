@@ -1,0 +1,1041 @@
+{
+  "status": "PASS",
+  "n_trained_runs": 4,
+  "masks": [
+    {
+      "run_id": "s8_bnd_rs_ao0",
+      "trained_prop_mode": "rs_exact",
+      "trained_aperture_outside": 0.0,
+      "trained_pad_factor": 2,
+      "trained_eps_c128_mean": 0.008869362989705955,
+      "trained_eta_mean": 8.110618754801888e-09,
+      "native_reprobe_eps_c128_mean": 0.008869362830478018,
+      "native_reprobe_parity_rel_diff": 1.7952578621076178e-08,
+      "h_eff_sha256": "af49f907a572c6535ec1a42958251693f7d8dacd9f39fbcdc76f5889fe5fff21",
+      "box_expansion_diffs": {
+        "rs_exact_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 8.693443152440701e-15,
+          "rel_op_diff_global_gain": 8.700306570555423e-15
+        },
+        "rs_exact_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 7.0242543452154195e-15,
+          "rel_op_diff_global_gain": 7.030301081242527e-15
+        },
+        "rs_exact_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.997243261557571,
+          "rel_op_diff_global_gain": 0.9995570656058165
+        },
+        "rs_exact_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.998564431765424,
+          "rel_op_diff_global_gain": 0.9995403317761963
+        },
+        "asm_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9936737964491227,
+          "rel_op_diff_global_gain": 0.9957502647735618
+        },
+        "asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.7754582522926547,
+          "rel_op_diff_global_gain": 0.8681862512743553
+        },
+        "asm_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9972463179367784,
+          "rel_op_diff_global_gain": 0.9995700737134408
+        },
+        "asm_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9985275720670655,
+          "rel_op_diff_global_gain": 0.999992966886244
+        },
+        "bl_asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.7575143932400421,
+          "rel_op_diff_global_gain": 0.8094252471249709
+        }
+      },
+      "cross_evaluations": [
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.008869362830478018,
+          "rel_eps_c128_mean": 0.026509172332360928,
+          "eta_fov_mean": 8.110619207370649e-09,
+          "eta_coh_mean": 2.862548040004242e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 8.813758884810579e-15,
+            "rel_op_diff_global_gain": 8.81768890956574e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.008869362830478018,
+          "rel_eps_c128_mean": 0.026509172332360928,
+          "eta_fov_mean": 8.110619207370667e-09,
+          "eta_coh_mean": 2.8625480400042494e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 7.0242543452154195e-15,
+            "rel_op_diff_global_gain": 7.030301081242527e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.008869362830478022,
+          "rel_eps_c128_mean": 0.02650917233236094,
+          "eta_fov_mean": 8.110619207370614e-09,
+          "eta_coh_mean": 2.862548040004231e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 5.997038704354926e-17,
+            "rel_op_diff_global_gain": 5.593911111608899e-20
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.3341714184013993,
+          "rel_eps_c128_mean": 0.9983268871046604,
+          "eta_fov_mean": 0.007666923273790944,
+          "eta_coh_mean": 0.0009612813347173858,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9995430618345694,
+            "rel_op_diff_global_gain": 0.9999722800069377
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.334215070395638,
+          "rel_eps_c128_mean": 0.998410790219653,
+          "eta_fov_mean": 0.0038636035510430495,
+          "eta_coh_mean": 0.000285688315617411,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9993926042384146,
+            "rel_op_diff_global_gain": 0.9999307937107269
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3340784444049171,
+          "rel_eps_c128_mean": 0.9980209835852947,
+          "eta_fov_mean": 0.0004003808536786585,
+          "eta_coh_mean": 0.0001345077203047819,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9995124546888098,
+            "rel_op_diff_global_gain": 0.9999759225900017
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.3334672183961698,
+          "rel_eps_c128_mean": 0.9960913225692358,
+          "eta_fov_mean": 8.669826227852893e-07,
+          "eta_coh_mean": 1.4095956230096045e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9957467167502372,
+            "rel_op_diff_global_gain": 0.998290778614182
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.2843768613434856,
+          "rel_eps_c128_mean": 0.848194672404949,
+          "eta_fov_mean": 1.2603698533254308e-08,
+          "eta_coh_mean": 1.1700908692707046e-09,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.810849817093011,
+            "rel_op_diff_global_gain": 0.8733877564427432
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.18211889905376932,
+          "rel_eps_c128_mean": 0.5417917355772507,
+          "eta_fov_mean": 8.890880669616741e-09,
+          "eta_coh_mean": 4.672717938165229e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.5934877783833961,
+            "rel_op_diff_global_gain": 0.6241332814792487
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33422334941764387,
+          "rel_eps_c128_mean": 0.9984387909681773,
+          "eta_fov_mean": 0.02339125674604879,
+          "eta_coh_mean": 0.0016620479733886323,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9990262937280657,
+            "rel_op_diff_global_gain": 0.9999567840213596
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33436349140137206,
+          "rel_eps_c128_mean": 0.9988566793572251,
+          "eta_fov_mean": 0.006935418619446597,
+          "eta_coh_mean": 0.0003973221927624967,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9995745218841475,
+            "rel_op_diff_global_gain": 0.999920110254412
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33418686821755994,
+          "rel_eps_c128_mean": 0.9983297930212017,
+          "eta_fov_mean": 0.003103068976508994,
+          "eta_coh_mean": 0.00025326284320817047,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9995684612674242,
+            "rel_op_diff_global_gain": 0.9999419656664364
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.2570541433953004,
+          "rel_eps_c128_mean": 0.7676179957437752,
+          "eta_fov_mean": 1.045114736186745e-08,
+          "eta_coh_mean": 8.926492293862644e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.8033358364906877,
+            "rel_op_diff_global_gain": 0.8299020003908834
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.14820847705096385,
+          "rel_eps_c128_mean": 0.441902481214116,
+          "eta_fov_mean": 8.71525519729146e-09,
+          "eta_coh_mean": 4.3975797633334687e-10,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.5827165164041687,
+            "rel_op_diff_global_gain": 0.5952866543141259
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "s8_bnd_rs_ao1",
+      "trained_prop_mode": "rs_exact",
+      "trained_aperture_outside": 1.0,
+      "trained_pad_factor": 2,
+      "trained_eps_c128_mean": 0.0025439007415295617,
+      "trained_eta_mean": 0.007862568711174774,
+      "native_reprobe_eps_c128_mean": 0.002543900688727656,
+      "native_reprobe_parity_rel_diff": 2.075627589589855e-08,
+      "h_eff_sha256": "560a28231004882ceb5591e3ab73d40f3cf5f6643842254fb8f5822d4e9f44d1",
+      "box_expansion_diffs": {
+        "rs_exact_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 1.3050961353366394e-15,
+          "rel_op_diff_global_gain": 1.301899839851613e-15
+        },
+        "rs_exact_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 1.0722868867584588e-15,
+          "rel_op_diff_global_gain": 1.0808679044669171e-15
+        },
+        "rs_exact_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9982722775288064,
+          "rel_op_diff_global_gain": 0.9989696519762156
+        },
+        "rs_exact_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9982274843422252,
+          "rel_op_diff_global_gain": 0.9995687469737067
+        },
+        "asm_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.5598812017055953,
+          "rel_op_diff_global_gain": 0.5618927202601429
+        },
+        "asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.12621572706217496,
+          "rel_op_diff_global_gain": 0.12675703638766458
+        },
+        "asm_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9979851537680734,
+          "rel_op_diff_global_gain": 0.9997708003259523
+        },
+        "asm_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9982927629295092,
+          "rel_op_diff_global_gain": 0.9997880099063017
+        },
+        "bl_asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.08427119832121223,
+          "rel_op_diff_global_gain": 0.08440829780972067
+        }
+      },
+      "cross_evaluations": [
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33368904349752015,
+          "rel_eps_c128_mean": 0.9968959594021072,
+          "eta_fov_mean": 1.961972615982707e-05,
+          "eta_coh_mean": 1.1555707024694987e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.274114902040283e-15,
+            "rel_op_diff_global_gain": 1.2827319322204834e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33368904349752015,
+          "rel_eps_c128_mean": 0.9968959594021072,
+          "eta_fov_mean": 1.9619726159827113e-05,
+          "eta_coh_mean": 1.1555707024695014e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.0722868867584588e-15,
+            "rel_op_diff_global_gain": 1.0808679044669171e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33368904349752015,
+          "rel_eps_c128_mean": 0.9968959594021072,
+          "eta_fov_mean": 1.9619726159826988e-05,
+          "eta_coh_mean": 1.155570702469494e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 7.923850401764314e-17,
+            "rel_op_diff_global_gain": 1.2901363101356069e-20
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.002543900688727656,
+          "rel_eps_c128_mean": 0.007593152865231948,
+          "eta_fov_mean": 0.007862568754492878,
+          "eta_coh_mean": 6.010057266858104e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9986485766782285,
+            "rel_op_diff_global_gain": 0.9995750097082077
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.3335706716783954,
+          "rel_eps_c128_mean": 0.9965011716050756,
+          "eta_fov_mean": 0.005316735412663577,
+          "eta_coh_mean": 0.0005756921697517585,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9883951003855295,
+            "rel_op_diff_global_gain": 0.9894424469438626
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3339111048043466,
+          "rel_eps_c128_mean": 0.9975267898327927,
+          "eta_fov_mean": 0.0005154624418895385,
+          "eta_coh_mean": 0.00015558934715671478,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9616463468343781,
+            "rel_op_diff_global_gain": 0.9626554875242749
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33389902967527413,
+          "rel_eps_c128_mean": 0.9975142033903543,
+          "eta_fov_mean": 4.0962983978609427e-05,
+          "eta_coh_mean": 1.684349907780574e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.5677549090205313,
+            "rel_op_diff_global_gain": 0.5694654962551944
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33367081191983705,
+          "rel_eps_c128_mean": 0.9968464420963719,
+          "eta_fov_mean": 2.049107407572514e-05,
+          "eta_coh_mean": 1.1779440505680942e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.11784802058015269,
+            "rel_op_diff_global_gain": 0.11831760490352829
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33369562284781296,
+          "rel_eps_c128_mean": 0.9969143940053176,
+          "eta_fov_mean": 1.9781642949236853e-05,
+          "eta_coh_mean": 1.1605515575290484e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.0509455042967782,
+            "rel_op_diff_global_gain": 0.05108402744974101
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.32686798993932886,
+          "rel_eps_c128_mean": 0.9762307788562137,
+          "eta_fov_mean": 0.025112679281211095,
+          "eta_coh_mean": 0.0013615222272828692,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9985065182262317,
+            "rel_op_diff_global_gain": 0.9993277854160413
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33409098391092273,
+          "rel_eps_c128_mean": 0.9980690669342538,
+          "eta_fov_mean": 0.008101885689397731,
+          "eta_coh_mean": 0.0005521451514112086,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9885803847128792,
+            "rel_op_diff_global_gain": 0.9890557005837983
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3342389654159583,
+          "rel_eps_c128_mean": 0.9985232221502509,
+          "eta_fov_mean": 0.0035982438281945807,
+          "eta_coh_mean": 0.0003178053440041552,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9790904486140043,
+            "rel_op_diff_global_gain": 0.9803138183309503
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33367176846406477,
+          "rel_eps_c128_mean": 0.996849944722381,
+          "eta_fov_mean": 1.990831470656627e-05,
+          "eta_coh_mean": 1.1650865026477669e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.079589268537233,
+            "rel_op_diff_global_gain": 0.07969686349436389
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3337065726383588,
+          "rel_eps_c128_mean": 0.996947082907214,
+          "eta_fov_mean": 1.969656997540176e-05,
+          "eta_coh_mean": 1.158105976385436e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.039437626615621474,
+            "rel_op_diff_global_gain": 0.03949177043896534
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "s8_bnd_asm_ao0",
+      "trained_prop_mode": "asm",
+      "trained_aperture_outside": 0.0,
+      "trained_pad_factor": 2,
+      "trained_eps_c128_mean": 9.449185022871439e-07,
+      "trained_eta_mean": 5.213669047089109e-06,
+      "native_reprobe_eps_c128_mean": 9.449179176119128e-07,
+      "native_reprobe_parity_rel_diff": 6.187573104349155e-07,
+      "h_eff_sha256": "f3746ea72f37d855ece8bd18f62ef2436c14b9826ab7e7d3e000b7a40659e15e",
+      "box_expansion_diffs": {
+        "rs_exact_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 2.6466053958745196e-15,
+          "rel_op_diff_global_gain": 2.647046218948633e-15
+        },
+        "rs_exact_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 2.1644465787640326e-15,
+          "rel_op_diff_global_gain": 2.177370815503765e-15
+        },
+        "rs_exact_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.996599736277723,
+          "rel_op_diff_global_gain": 0.9992998823784977
+        },
+        "rs_exact_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9976638129275266,
+          "rel_op_diff_global_gain": 0.9994829754170379
+        },
+        "asm_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9389215917978897,
+          "rel_op_diff_global_gain": 0.9417052329376657
+        },
+        "asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.34907734136178653,
+          "rel_op_diff_global_gain": 0.35411971926668134
+        },
+        "asm_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.998340186409816,
+          "rel_op_diff_global_gain": 0.9999235941320529
+        },
+        "asm_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9986630392201868,
+          "rel_op_diff_global_gain": 0.999986752819921
+        },
+        "bl_asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.20637177843971666,
+          "rel_op_diff_global_gain": 0.20707715300805
+        }
+      },
+      "cross_evaluations": [
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.3002501852297303,
+          "rel_eps_c128_mean": 0.8969524183212394,
+          "eta_fov_mean": 7.058891874586926e-07,
+          "eta_coh_mean": 2.387922635067975e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 2.6598153083554336e-15,
+            "rel_op_diff_global_gain": 2.6630939633059414e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.30025018522973035,
+          "rel_eps_c128_mean": 0.8969524183212394,
+          "eta_fov_mean": 7.058891874586943e-07,
+          "eta_coh_mean": 2.38792263506798e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 2.1644465787640326e-15,
+            "rel_op_diff_global_gain": 2.177370815503765e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3002501852297303,
+          "rel_eps_c128_mean": 0.8969524183212394,
+          "eta_fov_mean": 7.058891874586898e-07,
+          "eta_coh_mean": 2.387922635067965e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.0495514975236628e-16,
+            "rel_op_diff_global_gain": 4.670637454494648e-22
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33432842462978174,
+          "rel_eps_c128_mean": 0.9987613091234198,
+          "eta_fov_mean": 0.008685825431804114,
+          "eta_coh_mean": 0.0010911036793484668,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9991981819676554,
+            "rel_op_diff_global_gain": 0.9998032632531637
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33404015661631403,
+          "rel_eps_c128_mean": 0.9979031340205456,
+          "eta_fov_mean": 0.004335962283658479,
+          "eta_coh_mean": 0.0003777869598936486,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9987956500262679,
+            "rel_op_diff_global_gain": 0.9994647460668978
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3345048965533807,
+          "rel_eps_c128_mean": 0.9992695262946797,
+          "eta_fov_mean": 0.0004715841820041336,
+          "eta_coh_mean": 0.00016824037392156738,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9984250486845795,
+            "rel_op_diff_global_gain": 0.9991505017565805
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 9.449179176119128e-07,
+          "rel_eps_c128_mean": 2.810178337416405e-06,
+          "eta_fov_mean": 5.213669384829948e-06,
+          "eta_coh_mean": 5.128482206579303e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9450215565509335,
+            "rel_op_diff_global_gain": 0.9478996282612207
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.29605112290641594,
+          "rel_eps_c128_mean": 0.884476817695462,
+          "eta_fov_mean": 8.704087250841513e-07,
+          "eta_coh_mean": 2.6008975703714394e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.3278977618756797,
+            "rel_op_diff_global_gain": 0.33229245368374133
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.2999888471621214,
+          "rel_eps_c128_mean": 0.8961677465288931,
+          "eta_fov_mean": 7.346310014018083e-07,
+          "eta_coh_mean": 2.4329070285965126e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.14297543590554038,
+            "rel_op_diff_global_gain": 0.1435211657575481
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33426610567996534,
+          "rel_eps_c128_mean": 0.9985604919959525,
+          "eta_fov_mean": 0.025279577521053247,
+          "eta_coh_mean": 0.0018392641367960944,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9995687436850291,
+            "rel_op_diff_global_gain": 0.9999815320748932
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.3342020539392197,
+          "rel_eps_c128_mean": 0.9984016319233214,
+          "eta_fov_mean": 0.0073413015913963405,
+          "eta_coh_mean": 0.0004390209303157377,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9986364827659389,
+            "rel_op_diff_global_gain": 0.9995759541964438
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33414610461564614,
+          "rel_eps_c128_mean": 0.9982000012134313,
+          "eta_fov_mean": 0.0032255191002568077,
+          "eta_coh_mean": 0.0003054419941143821,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9986894710611142,
+            "rel_op_diff_global_gain": 0.9994625100699139
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.2994914773728541,
+          "rel_eps_c128_mean": 0.8946149483363082,
+          "eta_fov_mean": 7.464486354657742e-07,
+          "eta_coh_mean": 2.460746352094012e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.19474440003876237,
+            "rel_op_diff_global_gain": 0.1952974346923057
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.3002777750978123,
+          "rel_eps_c128_mean": 0.8970767590186123,
+          "eta_fov_mean": 7.167493390090989e-07,
+          "eta_coh_mean": 2.4097199995967215e-07,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.09897268403540843,
+            "rel_op_diff_global_gain": 0.09917791826205173
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "s8_bnd_asm_ao1",
+      "trained_prop_mode": "asm",
+      "trained_aperture_outside": 1.0,
+      "trained_pad_factor": 2,
+      "trained_eps_c128_mean": 2.2231022569222068e-06,
+      "trained_eta_mean": 0.023581863385103895,
+      "native_reprobe_eps_c128_mean": 2.2231026244981165e-06,
+      "native_reprobe_parity_rel_diff": 1.6534368069726718e-07,
+      "h_eff_sha256": "8cc4fed78e45c6d7abda6662fd49b5ca0459902ec19b29dcecaa0410efa78d19",
+      "box_expansion_diffs": {
+        "rs_exact_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 1.524075234490455e-15,
+          "rel_op_diff_global_gain": 1.5310326985561162e-15
+        },
+        "rs_exact_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 1.1744889682408992e-15,
+          "rel_op_diff_global_gain": 1.1768674170911391e-15
+        },
+        "rs_exact_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9966950651961869,
+          "rel_op_diff_global_gain": 0.9994520584155004
+        },
+        "rs_exact_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.9938500093500204,
+          "rel_op_diff_global_gain": 0.9966230021333284
+        },
+        "asm_ao0_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.5619465793752244,
+          "rel_op_diff_global_gain": 0.5651661225638555
+        },
+        "asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.13375098359387483,
+          "rel_op_diff_global_gain": 0.13415270181804925
+        },
+        "asm_ao1_2M_to_4M": {
+          "rel_op_diff_per_wl_gain": 0.9988826628586503,
+          "rel_op_diff_global_gain": 0.9997957072069853
+        },
+        "asm_ao1_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.997662166763436,
+          "rel_op_diff_global_gain": 0.9989064209196079
+        },
+        "bl_asm_ao0_4M_to_6M": {
+          "rel_op_diff_per_wl_gain": 0.08429842520410978,
+          "rel_op_diff_global_gain": 0.08438692926537296
+        }
+      },
+      "cross_evaluations": [
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.33208204203143726,
+          "rel_eps_c128_mean": 0.9921254727519024,
+          "eta_fov_mean": 1.9822646052954756e-05,
+          "eta_coh_mean": 1.293248717094967e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.502751860098132e-15,
+            "rel_op_diff_global_gain": 1.5118966618649762e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.3320820420314372,
+          "rel_eps_c128_mean": 0.9921254727519024,
+          "eta_fov_mean": 1.9822646052954804e-05,
+          "eta_coh_mean": 1.29324871709497e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.1744889682408992e-15,
+            "rel_op_diff_global_gain": 1.1768674170911391e-15
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33208204203143726,
+          "rel_eps_c128_mean": 0.9921254727519024,
+          "eta_fov_mean": 1.982264605295468e-05,
+          "eta_coh_mean": 1.2932487170949617e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 1.0413071824896752e-16,
+            "rel_op_diff_global_gain": 2.180302299025196e-16
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.31703887860435354,
+          "rel_eps_c128_mean": 0.947037440130895,
+          "eta_fov_mean": 0.008274131398713445,
+          "eta_coh_mean": 0.0007707000078845465,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.995282609590606,
+            "rel_op_diff_global_gain": 0.9964314804118858
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.33420177603338497,
+          "rel_eps_c128_mean": 0.9983760228367249,
+          "eta_fov_mean": 0.004529121265658645,
+          "eta_coh_mean": 0.0004198684408862099,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.982341703639059,
+            "rel_op_diff_global_gain": 0.9849509081723226
+          }
+        },
+        {
+          "prop_mode": "rs_exact",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.333821560260836,
+          "rel_eps_c128_mean": 0.997249458810088,
+          "eta_fov_mean": 0.0002538891305167748,
+          "eta_coh_mean": 8.524100448979994e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9118743801296788,
+            "rel_op_diff_global_gain": 0.916709608297382
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 0.3314245286747591,
+          "rel_eps_c128_mean": 0.9901232990163454,
+          "eta_fov_mean": 4.266853955786434e-05,
+          "eta_coh_mean": 1.9390428077314694e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.5677884378709587,
+            "rel_op_diff_global_gain": 0.5706244876191172
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.3320460881919046,
+          "rel_eps_c128_mean": 0.9920180234963045,
+          "eta_fov_mean": 2.0781343290432464e-05,
+          "eta_coh_mean": 1.320269265154187e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.12554703947929646,
+            "rel_op_diff_global_gain": 0.12588865248257022
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33208060731816136,
+          "rel_eps_c128_mean": 0.9921195347452507,
+          "eta_fov_mean": 1.9962346650045365e-05,
+          "eta_coh_mean": 1.2958892693785917e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.053798732426487805,
+            "rel_op_diff_global_gain": 0.05384317807440967
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 2,
+          "sim_size": 100,
+          "eps_c128_mean": 2.2231026244981165e-06,
+          "rel_eps_c128_mean": 6.594441394033419e-06,
+          "eta_fov_mean": 0.02358186344901802,
+          "eta_coh_mean": 0.0004180077420884843,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9960574921195728,
+            "rel_op_diff_global_gain": 0.9968292754490476
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.334016496491349,
+          "rel_eps_c128_mean": 0.9978573849270159,
+          "eta_fov_mean": 0.007506744494174884,
+          "eta_coh_mean": 0.00046616906155805954,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9845809403662176,
+            "rel_op_diff_global_gain": 0.985302928927006
+          }
+        },
+        {
+          "prop_mode": "asm",
+          "aperture_outside": 1.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33310068476759414,
+          "rel_eps_c128_mean": 0.9951579875579711,
+          "eta_fov_mean": 0.003051350965655856,
+          "eta_coh_mean": 0.00027212423954207823,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.9702501383977554,
+            "rel_op_diff_global_gain": 0.9734286469757231
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 4,
+          "sim_size": 200,
+          "eps_c128_mean": 0.3320979159420485,
+          "rel_eps_c128_mean": 0.9921723560701062,
+          "eta_fov_mean": 2.0109308488922497e-05,
+          "eta_coh_mean": 1.30447600735075e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.07968752312702458,
+            "rel_op_diff_global_gain": 0.07982031526889122
+          }
+        },
+        {
+          "prop_mode": "bl_asm",
+          "aperture_outside": 0.0,
+          "pad_factor": 6,
+          "sim_size": 300,
+          "eps_c128_mean": 0.33206279672762545,
+          "rel_eps_c128_mean": 0.9920679332029441,
+          "eta_fov_mean": 1.98847212618437e-05,
+          "eta_coh_mean": 1.2948651384167666e-05,
+          "diff_vs_rs_ao0_pad6": {
+            "rel_op_diff_per_wl_gain": 0.040343422514241396,
+            "rel_op_diff_global_gain": 0.04038189541550804
+          }
+        }
+      ]
+    }
+  ],
+  "untrained_uniform_stack_padding": {
+    "config": {
+      "K": 8,
+      "M_layer": 50,
+      "W": 1,
+      "lambda_m": 5.5e-07,
+      "dil_lam": 37.5,
+      "dll_lam": 18.75,
+      "dlo_lam": 37.5
+    },
+    "rs_exact_ao0": {
+      "eta_fov": {
+        "pad2": 0.012495859686372686,
+        "pad4": 0.012495859686372741,
+        "pad6": 0.012495859686372656
+      },
+      "diff_2M_to_4M": 2.0650754236001254e-15,
+      "diff_4M_to_6M": 1.203646592591001e-15
+    },
+    "rs_exact_ao1": {
+      "eta_fov": {
+        "pad2": 0.04100575941639197,
+        "pad4": 0.019314994395742354,
+        "pad6": 0.015336717621190299
+      },
+      "diff_2M_to_4M": 0.6878625193869029,
+      "diff_4M_to_6M": 0.13355684563956557
+    },
+    "asm_ao0": {
+      "eta_fov": {
+        "pad2": 0.012506897689259775,
+        "pad4": 0.012480991304237828,
+        "pad6": 0.012501117602973963
+      },
+      "diff_2M_to_4M": 0.03195176367269931,
+      "diff_4M_to_6M": 0.0051947962561510385
+    },
+    "asm_ao1": {
+      "eta_fov": {
+        "pad2": 0.03998379470016335,
+        "pad4": 0.019795025966417242,
+        "pad6": 0.01634965188939457
+      },
+      "diff_2M_to_4M": 0.6891586439327896,
+      "diff_4M_to_6M": 0.1367884804654572
+    }
+  }
+}

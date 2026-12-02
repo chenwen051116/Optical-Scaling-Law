@@ -1,0 +1,15 @@
+{
+  "schema_version": "portable_environment_v1",
+  "generated_at_utc": "2026-12-02T19:09:58.275296+00:00",
+  "software": {
+    "python": "3.11.14 / 3.13.5",
+    "numpy": "2.1.3",
+    "pytorch": "2.7.1 / 2.12.0+cu130"
+  },
+  "gpu_architectures_used": [
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 4090",
+    "NVIDIA GeForce RTX 2080 Ti"
+  ],
+  "notes": "Software and accelerator models used across the numerical experiments."
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "step8_image_bw_fixed_gain_lock_v1",
+  "created_at_utc": "2026-11-22T04:55:28.582142+00:00",
+  "fixed_config": {
+    "K": 8,
+    "M_layer": 60,
+    "W": 15,
+    "B": 8,
+    "Ni_side": 5,
+    "No_side": 5,
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "epochs": 50,
+    "batch_size": 64,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "loss_eps": 1e-10,
+    "N_params": 28800,
+    "D_full": 18750,
+    "N_over_D_full": 1.536
+  },
+  "encodings": [
+    "mnist_spatial",
+    "fmnist_pca_complex"
+  ],
+  "band_width_grid": [
+    0.05,
+    0.1,
+    0.175,
+    0.3
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "metrics_protocol": {
+    "eps_test_refit_per_entry": "min_m Tr((A - m A_est) Sigma_test (A - m A_est)^H) / (No * Tr(Sigma_test))",
+    "eps_test_frozen_train_gain_per_entry": "same test per-entry MSE evaluated with m_train fit strictly on Sigma_train",
+    "eps_train_refit_per_entry": "train-split per-entry MSE under m_train",
+    "frozen_over_refit_ratio": "eps_test_frozen_train_gain_per_entry / eps_test_refit_per_entry",
+    "eta_fov_mean": "mean_w(P_out,FOV / P_in,FOV)",
+    "eta_coh_mean": "mean_w(||A_est[w]||_F^2 / Ni)"
+  },
+  "predeclared_criteria": {
+    "primary_hypothesis": "At fixed geometry (M=60, K=8, W=15, B=8, N/D_full=1.536), increasing BW across [0.05, 0.10, 0.175, 0.30] (Phi_raw=[1.60, 3.20, 5.60, 9.60]) with paired targets/seeds reduces both refitted and train-frozen test MSE by >10x from BW=0.05 to BW=0.175 and BW=0.30 across every seed (0,1,2) in both encodings.",
+    "secondary_bw030_question": "Measure directly whether BW=0.30 (Phi_raw=9.60) reduces or preserves the ~2.76x gap observed at BW=0.175 vs pred_full_d25=3.9313e-5.",
+    "fixed_gain_question": "Quantify test-vs-train gain shift overhead via frozen_over_refit_ratio when detector gains are fit strictly on training images and frozen at test evaluation."
+  },
+  "train_only_calibration_spectra": {
+    "mnist_spatial": {
+      "n_train_pool": 60000,
+      "train_effective_rank_pr": 1.5851722393494803,
+      "train_effective_rank_95": 7,
+      "train_effective_rank_99": 13,
+      "train_eigenvalues": [
+        6.586543181969482,
+        0.453038916659166,
+        0.298138238306898,
+        0.2189923984383967,
+        0.19750049677708126,
+        0.14398541367782647,
+        0.1062985015646158,
+        0.07440143764997102,
+        0.050387977505294196,
+        0.042976623117271455,
+        0.033602514676234416,
+        0.02365135614735208,
+        0.022950341972192378,
+        0.018337120097310217,
+        0.015566548492119614,
+        0.012170022764289476,
+        0.008670942716013343,
+        0.007336050267083841,
+        0.0068900273324377405,
+        0.005904151969343432,
+        0.003124456128945655,
+        0.0012361919696517493,
+        0.0009195121992784483,
+        0.0006485804467874334,
+        6.189027720821045e-05
+      ]
+    },
+    "fmnist_pca_complex": {
+      "n_train_pool": 30000,
+      "train_effective_rank_pr": 5.122045538143013,
+      "train_effective_rank_95": 16,
+      "train_effective_rank_99": 23,
+      "train_eigenvalues": [
+        3.007337485578212,
+        1.838914060301029,
+        0.62328614651457,
+        0.5135706480352129,
+        0.398513407693155,
+        0.35817080486115577,
+        0.24253552328174205,
+        0.19728251822254064,
+        0.13977107501198757,
+        0.1360991871156838,
+        0.10287976675805299,
+        0.09458711147723277,
+        0.07928381461532319,
+        0.06832191739909958,
+        0.06296577687474765,
+        0.06110178247252734,
+        0.05718616848207556,
+        0.054220321415543185,
+        0.047529899920561405,
+        0.04701560858064727,
+        0.04487377637683913,
+        0.04211487813516788,
+        0.039890618641392254,
+        0.03852309641728791,
+        0.037356543616827956
+      ]
+    }
+  },
+  "forecasts_by_encoding": {
+    "mnist_spatial": {
+      "pred_full_d25": 3.9312783429930086e-05,
+      "pred_tail_aware": 3.760678413395698e-05,
+      "optimal_d_tail": 24,
+      "pred_naive_dpr": 1.971271041367229e-08,
+      "sweep_predictions": [
+        {
+          "band_width": 0.05,
+          "phi_spec_raw": 1.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "spectrally_crowded"
+        },
+        {
+          "band_width": 0.1,
+          "phi_spec_raw": 3.2,
+          "N_over_D_full": 1.536,
+          "regime_expected": "spectrally_crowded"
+        },
+        {
+          "band_width": 0.175,
+          "phi_spec_raw": 5.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "uncrowded_above_phi4p5"
+        },
+        {
+          "band_width": 0.3,
+          "phi_spec_raw": 9.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "uncrowded_above_phi4p5"
+        }
+      ]
+    },
+    "fmnist_pca_complex": {
+      "pred_full_d25": 3.9312783429930086e-05,
+      "pred_tail_aware": 3.9312783429930086e-05,
+      "optimal_d_tail": 25,
+      "pred_naive_dpr": 4.98785100061663e-07,
+      "sweep_predictions": [
+        {
+          "band_width": 0.05,
+          "phi_spec_raw": 1.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "spectrally_crowded"
+        },
+        {
+          "band_width": 0.1,
+          "phi_spec_raw": 3.2,
+          "N_over_D_full": 1.536,
+          "regime_expected": "spectrally_crowded"
+        },
+        {
+          "band_width": 0.175,
+          "phi_spec_raw": 5.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "uncrowded_above_phi4p5"
+        },
+        {
+          "band_width": 0.3,
+          "phi_spec_raw": 9.6,
+          "N_over_D_full": 1.536,
+          "regime_expected": "uncrowded_above_phi4p5"
+        }
+      ]
+    }
+  },
+  "lock_sha256": "9e6cce21b3a24b30bf96a71735f7b248b557dec7e149303c7abd4017a8507023"
+}

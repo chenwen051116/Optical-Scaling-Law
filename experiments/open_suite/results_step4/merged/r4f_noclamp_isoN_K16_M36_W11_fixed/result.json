@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "r4f_noclamp_isoN_K16_M36_W11_fixed",
+    "out_dir": "./open_suite/results_step4/r4f_noclamp_isoN_K16_M36_W11_fixed",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 16,
+    "M_layer": 36,
+    "W": 11,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": 75.0,
+    "dlo_lam": 75.0,
+    "dll_lam": 37.5,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "loss_eps": 1e-30,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 20736,
+    "D_full": 13750,
+    "D_eff": 13750.0,
+    "N_over_D_full": 1.5080727272727272,
+    "N_over_D_eff": 1.5080727272727272,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 11.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 75.0,
+    "dll_lam": 37.5,
+    "dlo_lam": 75.0,
+    "sim_size": 72
+  },
+  "metrics": {
+    "eps_c128_mean": 0.0846462998249309,
+    "eps_c128_median": 0.08627766164709234,
+    "eps_c128_p90": 0.08991163609681493,
+    "eps_c128_max": 0.09347129000126218,
+    "rel_eps_c128_mean": 0.25708008738310484,
+    "eta_mean": 8.834035864414391e-24,
+    "eps_dist_c128_mean": 0.0846462998249309,
+    "eps_dist_c128_median": 0.08627766164709234,
+    "rel_eps_dist_c128_mean": 0.25708008738310484
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.114999908073514e-07,
+      5.211250027059577e-07,
+      5.307499577611452e-07,
+      5.403749696597515e-07,
+      5.499999815583578e-07,
+      5.596249934569641e-07,
+      5.692500053555705e-07,
+      5.788749604107579e-07,
+      5.884999723093642e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.08799836283015673,
+      0.07961803279400588,
+      0.09347129000126218,
+      0.08628827374956509,
+      0.08991163609681493,
+      0.08627766164709234,
+      0.08288322634361071,
+      0.08848261360522201,
+      0.081444745215759,
+      0.08000283670616058,
+      0.07473061908459033
+    ],
+    "rel_eps_c128": [
+      0.2640520351184088,
+      0.2645445946490454,
+      0.2648248435209772,
+      0.26363733841841475,
+      0.2648712211465808,
+      0.26330562682736924,
+      0.25953391790436764,
+      0.2552245077363327,
+      0.250396728468991,
+      0.2425382276742669,
+      0.23495191974939889
+    ],
+    "eta": [
+      7.343117542653585e-23,
+      1.420106332274672e-23,
+      4.744813033911762e-24,
+      2.394595146306292e-24,
+      1.0175387154155785e-24,
+      5.003275633822672e-25,
+      2.340233781861372e-25,
+      1.2845434535837361e-25,
+      1.5187735638745935e-25,
+      1.264648122321006e-25,
+      2.440614080957539e-25
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.03489453345537186
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.02011973038315773
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.016718581318855286
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.01279464177787304
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 0.010274368338286877
+    }
+  ],
+  "timing": {
+    "train_sec": 276.5997757911682,
+    "eval_sec": 0.010680198669433594,
+    "total_sec": 277.29490089416504
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

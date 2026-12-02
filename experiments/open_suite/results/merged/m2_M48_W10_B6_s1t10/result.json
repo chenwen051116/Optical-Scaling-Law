@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "m2_M48_W10_B6_s1t10",
+    "out_dir": "./open_suite/results/m2_M48_W10_B6_s1t10",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 8,
+    "M_layer": 48,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": 6,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": null,
+    "dlo_lam": null,
+    "dll_lam": null,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 1,
+    "target_seed": 10,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 18432,
+    "D_full": 12500,
+    "D_eff": 12500.0,
+    "N_over_D_full": 1.47456,
+    "N_over_D_eff": 1.47456,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 36.0,
+    "dll_lam": 18.0,
+    "dlo_lam": 36.0,
+    "sim_size": 96
+  },
+  "metrics": {
+    "eps_c128_mean": 0.0007502721558465571,
+    "eps_c128_median": 0.0006776151407485936,
+    "eps_c128_p90": 0.0008905273739224076,
+    "eps_c128_max": 0.000929854355229568,
+    "rel_eps_c128_mean": 0.0022397753771048875,
+    "eta_mean": 5.914741992899489e-07,
+    "eps_dist_c128_mean": 0.0007502721558465571,
+    "eps_dist_c128_median": 0.0006776151407485936,
+    "rel_eps_dist_c128_mean": 0.0022397753771048875
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.000929854355229568,
+      0.0008144158282397815,
+      0.0008861577093327231,
+      0.0008061843839245764,
+      0.000802894989114998,
+      0.0006725134941166192,
+      0.000669064189366388,
+      0.0006519367906476693,
+      0.0005920846777446544,
+      0.0006776151407485936
+    ],
+    "rel_eps_c128": [
+      0.0027191405982830747,
+      0.0024869837350295133,
+      0.0025120943698997205,
+      0.002495409604698937,
+      0.002392466804407115,
+      0.0019505338497864816,
+      0.0019728824607179395,
+      0.001987635782355215,
+      0.0017893759251622278,
+      0.0020912306407086484
+    ],
+    "eta": [
+      1.9472356739132932e-06,
+      1.207434106644836e-06,
+      8.316894203762605e-07,
+      5.830989830360065e-07,
+      4.173485855575822e-07,
+      3.067168009282438e-07,
+      2.0754291926973501e-07,
+      1.631107771696409e-07,
+      1.3016317569317478e-07,
+      1.2040155031071652e-07
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.0017618779093027115
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.0007229674374684691
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.0006062350585125387
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.0004552800382953137
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 8.978612459031865e-05
+    }
+  ],
+  "timing": {
+    "train_sec": 236.28087878227234,
+    "eval_sec": 0.010708332061767578,
+    "total_sec": 237.01869225502014
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

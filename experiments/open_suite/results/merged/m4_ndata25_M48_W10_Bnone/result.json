@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "m4_ndata25_M48_W10_Bnone",
+    "out_dir": "./open_suite/results/m4_ndata25_M48_W10_Bnone",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 8,
+    "M_layer": 48,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": null,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": null,
+    "dlo_lam": null,
+    "dll_lam": null,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": 25,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 16,
+    "seed": 0,
+    "target_seed": 0,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": null,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 18432,
+    "D_full": 12500,
+    "D_eff": 12500.0,
+    "N_over_D_full": 1.47456,
+    "N_over_D_eff": 1.47456,
+    "d_eff_input": 25.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 36.0,
+    "dll_lam": 18.0,
+    "dlo_lam": 36.0,
+    "sim_size": 96
+  },
+  "metrics": {
+    "eps_c128_mean": 0.04782847378662352,
+    "eps_c128_median": 0.046298892184801294,
+    "eps_c128_p90": 0.06257285648057652,
+    "eps_c128_max": 0.06391471489981419,
+    "rel_eps_c128_mean": 0.14483401390431092,
+    "eta_mean": 6.505691029511129e-07,
+    "eps_dist_c128_mean": 0.04782847378662352,
+    "eps_dist_c128_median": 0.046298892184801294,
+    "rel_eps_dist_c128_mean": 0.14483401390431092
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.03978646768467071,
+      0.030020953197320753,
+      0.027063789510228867,
+      0.054596437273009786,
+      0.05693673328033724,
+      0.046298892184801294,
+      0.06391471489981419,
+      0.06242376110066122,
+      0.039503091998942405,
+      0.05773989673644874
+    ],
+    "rel_eps_c128": [
+      0.11938515018270136,
+      0.09974977546997486,
+      0.07667770308973208,
+      0.16680898555879128,
+      0.1677302596943214,
+      0.14129681536799896,
+      0.2001374355399737,
+      0.18005880532699844,
+      0.12144976296188136,
+      0.17504544585073548
+    ],
+    "eta": [
+      1.9121448546655656e-06,
+      1.3230552803381257e-06,
+      8.867660857240842e-07,
+      6.332828741435699e-07,
+      4.931382056494656e-07,
+      3.659052744640689e-07,
+      2.8916957800208375e-07,
+      2.347378521986377e-07,
+      1.8853672288772673e-07,
+      1.7895430143780122e-07
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 0.016331439837813377
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 0.009022648446261883
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 0.007413522806018591
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 0.005797176156193018
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 0.005446328781545162
+    }
+  ],
+  "timing": {
+    "train_sec": 700.9964334964752,
+    "eval_sec": 0.024981021881103516,
+    "total_sec": 702.0167548656464
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2080 Ti",
+    "final_chunk_size": 16,
+    "torch_version": "2.12.0+cu130"
+  }
+}

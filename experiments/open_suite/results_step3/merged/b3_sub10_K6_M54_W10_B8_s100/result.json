@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "config": {
+    "run_id": "b3_sub10_K6_M54_W10_B8_s100",
+    "out_dir": "./open_suite/results_step3/b3_sub10_K6_M54_W10_B8_s100",
+    "prop_mode": "rs_exact",
+    "pad_factor": 2,
+    "aperture_outside": 0.0,
+    "K": 6,
+    "M_layer": 54,
+    "W": 10,
+    "Ni_side": 5,
+    "No_side": 5,
+    "B": 8,
+    "lambda_m": 5.5e-07,
+    "lambda_min_factor": 0.9125,
+    "lambda_max_factor": 1.0875,
+    "band_width": null,
+    "dil_factor": 1.5,
+    "dlo_factor": 1.5,
+    "dll_factor": 0.75,
+    "dil_lam": null,
+    "dlo_lam": null,
+    "dll_lam": null,
+    "epochs": 50,
+    "batch_size": 64,
+    "train_samples": 30000,
+    "fixed_dataset_size": null,
+    "lr": 0.02,
+    "weight_decay": 0.0001,
+    "chunk_size": 12,
+    "seed": 100,
+    "target_seed": 100,
+    "target_mode": "polar",
+    "target_rank": 5,
+    "smooth_sigma_frac": 0.3,
+    "input_dim": 10,
+    "input_dist": "uniform",
+    "phase_init": "zero",
+    "eval_ptq_noise": false,
+    "eval_misalignment": false,
+    "eval_cross_checks": false,
+    "save_checkpoint": false
+  },
+  "derived": {
+    "N_params": 17496,
+    "D_full": 12500,
+    "D_eff": 5000.0,
+    "N_over_D_full": 1.39968,
+    "N_over_D_eff": 3.4992,
+    "d_eff_input": 10.0,
+    "W_eff_spectral": 10.0,
+    "bw_rel": 0.17499999999999993,
+    "dil_lam": 40.5,
+    "dll_lam": 20.25,
+    "dlo_lam": 40.5,
+    "sim_size": 108
+  },
+  "metrics": {
+    "eps_c128_mean": 0.27256999374925484,
+    "eps_c128_median": 0.26987565546575615,
+    "eps_c128_p90": 0.28961421950141975,
+    "eps_c128_max": 0.30702866658608124,
+    "rel_eps_c128_mean": 0.8415923772247977,
+    "eta_mean": 0.00017221061503572618,
+    "eps_dist_c128_mean": 0.00010174753541661282,
+    "eps_dist_c128_median": 0.00010325816816524568,
+    "rel_eps_dist_c128_mean": 1.2414772717874468e-05
+  },
+  "per_channel": {
+    "wavelengths": [
+      5.018749789087451e-07,
+      5.125694428897987e-07,
+      5.232638500274334e-07,
+      5.339583140084869e-07,
+      5.446527779895405e-07,
+      5.553471851271752e-07,
+      5.660416491082287e-07,
+      5.767361130892823e-07,
+      5.87430520226917e-07,
+      5.981249842079706e-07
+    ],
+    "eps_c128": [
+      0.23898045949572858,
+      0.2570112553467283,
+      0.26766178569453314,
+      0.26987565546575615,
+      0.2848174452857898,
+      0.2876792809364574,
+      0.2663289098698356,
+      0.30702866658608124,
+      0.27386683226067066,
+      0.27244964655096765
+    ],
+    "rel_eps_c128": [
+      0.7739295359217894,
+      0.8269874069994663,
+      0.7981788213983783,
+      0.8500900756387576,
+      0.8439071287849603,
+      0.8834361483271536,
+      0.8803484477546548,
+      0.8799273898975829,
+      0.8390258249288888,
+      0.840092992596346
+    ],
+    "eta": [
+      0.00026851805240306564,
+      0.00024349753991787662,
+      0.0002130410071648766,
+      0.00019771931123736938,
+      0.0001782610565666747,
+      0.0001550150600716833,
+      0.0001437601678957765,
+      0.00012186648625776619,
+      0.00010328470628513987,
+      9.71427625570329e-05
+    ]
+  },
+  "cov_meta": null,
+  "cross_checks": {},
+  "ptq_noise": {},
+  "misalignment": {},
+  "val_curve": [
+    {
+      "epoch": 1,
+      "step": 468,
+      "val_mse": 5.107133983983658e-05
+    },
+    {
+      "epoch": 5,
+      "step": 2340,
+      "val_mse": 2.2344340322888456e-05
+    },
+    {
+      "epoch": 10,
+      "step": 4680,
+      "val_mse": 1.542512654850725e-05
+    },
+    {
+      "epoch": 25,
+      "step": 11700,
+      "val_mse": 8.137074473779649e-06
+    },
+    {
+      "epoch": 50,
+      "step": 23400,
+      "val_mse": 4.930324735141767e-07
+    }
+  ],
+  "timing": {
+    "train_sec": 693.143167257309,
+    "eval_sec": 0.03373098373413086,
+    "total_sec": 694.2120060920715
+  },
+  "provenance": {
+    "hostname": "anonymous-gpu-host",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2080 Ti",
+    "final_chunk_size": 12,
+    "torch_version": "2.12.0+cu130"
+  }
+}
